@@ -91,22 +91,6 @@ The generation form accepts:
 
 These choices are passed to the Outliner, Writer, and Editor. They do not change search, fact-checking, or SEO.
 
-## Architecture
-
-```mermaid
-flowchart LR
-    UI[Flask UI] --> API[Flask API]
-    API --> GEN[Generation service]
-    GEN --> GRAPH[LangGraph pipeline]
-    GRAPH --> AGENTS[Six local agents]
-    AGENTS --> OLLAMA[Ollama]
-    GRAPH --> SEARCH[DDGS + Requests + BeautifulSoup]
-    GRAPH --> STORE[articles/ filesystem]
-    GRAPH --> TRACE[LangSmith]
-```
-
-The Flask server starts generation in a background thread. The browser polls `/api/generations/{id}` for real status, logs, and agent outputs. Only one generation can run at a time.
-
 ## LangGraph workflow
 
 ```mermaid
