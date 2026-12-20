@@ -1,50 +1,49 @@
 # Retrospective
 
-This retrospective is based on the implemented application, the automated test run, and one complete local generation of the topic “How the water cycle works”.
+This retrospective describes the final application, the current automated test suite, and the Volcanoes and Dark Elves generation runs.
 
 ## What worked well
 
-- The six-agent LangGraph workflow ran end to end: research, outline, writing, fact-checking, one revision cycle, editing, final verification, SEO, and local save.
-- Real web research collected usable public sources, including a NASA page, and skipped inaccessible candidates.
-- Structured Ollama output worked for query planning and later agent steps when reasoning was disabled.
-- The Flask UI stayed usable during background generation, and the library showed only the verified article with Pending Approval status.
-- LangSmith returned a real trace ID and URL for the successful run.
-- Automated tests passed with mocked external services: 40 tests.
+- All six agents were implemented: Researcher, Outliner, Writer, Fact-checker, Editor, and SEO.
+- The LangGraph workflow ran end to end, including fact-check revision loops, final verification, SEO, and local save.
+- The Volcanoes run completed successfully, passed final verification, and was later approved as Published. It is the primary publishable example.
+- The Dark Elves run also completed and passed automated verification. It was rejected during human review and remains an example of the approval gate, not the primary publishable article.
+- LangSmith returned real trace IDs and URLs for both successful runs.
+- The current automated suite passed 122 tests with mocked Ollama, search, and LangSmith.
 
-## What was difficult
+## Generation time
 
-- Local model loading and unloading made the full pipeline slow. The successful 500-word run took about 8.5 minutes.
-- The first live run failed in the Editor with an Ollama “token repeat limit reached” error. Retries, a repeat penalty, and an editor fallback were added after that failure.
-- Keeping citations useful without making the prose repetitive was hard for the local writer and editor models.
+The observed Volcanoes run took 496 seconds. The observed Dark Elves run took 745 seconds. Those times are about 8 to 12 minutes on the local hardware used for these runs. Sequential model loading and unloading, fact-checking, and revision cycles account for most of the duration.
 
-## Model limitations
+## Research reliability
 
-- The Writer and Editor sometimes added decorative characters, such as emojis in the title, even though the article is meant to be a clean Markdown post.
-- The Editor did not keep the finished article within about 10% of the 500-word target. The saved article counted 673 words, including citations and the Sources section.
-- Fact-checking with a local model is cautious but not perfect. It can accept broadly related citations and may miss subtle overstatement.
+DDGS search was unreliable in earlier runs. Queries could fail, return no results, or ignore the original topic. The Researcher now uses the original topic as the first query, runs at most three distinct queries, retries failed or empty searches, and stores successful query results in a local cache for 24 hours.
 
-## Research limitations
+Search snippets are not used as evidence. Each candidate source must be downloaded and extracted, then checked for relevance and reliability. Pages that cannot be extracted are skipped.
 
-- Some search results could not be downloaded or extracted, so they were skipped.
-- Only public HTML and plain-text pages were used. Paywalled or script-heavy pages were not available as evidence.
-- The final article cited three of the accepted sources. Unused sources were omitted from the saved Sources section.
+## Research security
 
-## Fact-checking limitations
+Research downloads accept public HTTPS pages only. HTTP URLs, private or local addresses, attachments, and unexpected content types are rejected. DNS and SSRF checks run before a page is fetched. Webpage text is treated as untrusted data. These controls reduce risk; they do not make research risk-free.
 
-- Verification is limited to the downloaded source text. It cannot confirm facts outside that evidence.
-- The successful run needed one revision cycle before the article passed and later passed final verification after editing.
-- Repeated inline citations made the draft easy to trace, but they also show that the models treated citation density as a safety strategy.
+## Fact-checking and revisions
 
-## Performance considerations
+Early fact-checking was slow and often rechecked unchanged text. The Fact-checker now revises only the affected sections and reuses cached verification results for unchanged sections. If verification fails and revisions remain, the Writer rewrites the flagged sections and the Fact-checker runs again. After editing, the same Fact-checker performs final verification.
 
-- Only one model request runs at a time, which protects memory but increases total runtime.
-- Larger models such as `gemma3:12b` and `qwen3:14b` dominate the writing, editing, and fact-checking time.
-- Source analysis is chunked to stay within the 8192-token context window, which adds extra model calls during research.
+Fact-checking is limited to the downloaded source text. A passed automated review does not guarantee that every statement in the article is correct.
 
-## Potential future improvements
+## Length control
 
-- Stronger length control in the Writer and Editor.
-- Cleaner citation style with fewer repeated markers in every sentence.
-- Better source ranking toward official and primary pages.
-- Optional caching of research results for the same topic.
-- A small post-edit cleanup step that removes decorative characters without adding facts.
+The Writer and Editor aim at the selected word count. The finished article body is accepted within 15% of that target. Title, citation markers, citation URLs, and the Sources section are excluded from the body count.
+
+## Human approval
+
+Every saved article starts as Pending Approval. A person can approve, reject, download, or delete it. Approval updates local status only. Nothing is published to an external site. The Volcanoes article was approved. The Dark Elves article was rejected.
+
+## Remaining limitations
+
+- Local models can still produce imperfect structured output or awkward prose.
+- Combined markers such as `[S2, S4]` and occasional malformed markers such as `Ⓢ2` may remain in saved Markdown. Some citations are therefore not clickable.
+- The browser hides ordinary inline citation markers, but downloaded Markdown keeps the stored citations unchanged.
+- Web research still depends on publicly reachable pages.
+- Generation remains sequential and can take several minutes per article.
+- Human review is still needed before an article is treated as publishable.

@@ -4,7 +4,7 @@ A local multi-agent application that turns one topic into a researched, fact-che
 
 ## Features
 
-- General-topic article generation in English or Czech
+- General-topic article generation with configurable language, length, target audience, and writing style
 - Real web research with source download and extraction
 - Six specialized agents: Researcher, Outliner, Writer, Fact-checker, Editor, SEO
 - LangGraph orchestration with conditional routing and a revision loop
@@ -13,7 +13,8 @@ A local multi-agent application that turns one topic into a researched, fact-che
 - LangSmith tracing for observability
 - Background generation, progress polling, and cooperative cancellation
 - Local article library with approve, reject, download, and delete actions
-- Dark mode by default, with a remembered light/dark theme
+- Permanent dark mode throughout the application
+- Article detail view with Article and Technical details tabs
 
 ## Technology stack
 
@@ -79,6 +80,17 @@ python app.py
 
 Open [http://127.0.0.1:5000](http://127.0.0.1:5000).
 
+## Generation options
+
+The generation form accepts:
+
+- **Language:** English or Czech
+- **Article length:** 500, 1000, 1500, or 2000 words. The finished body may fall within 15% of the selected target.
+- **Target audience:** General audience, Beginners, or Experts
+- **Writing style:** Informative, Professional, Casual, or Storytelling
+
+These choices are passed to the Outliner, Writer, and Editor. They do not change search, fact-checking, or SEO.
+
 ## Architecture
 
 ```mermaid
@@ -120,6 +132,10 @@ flowchart TD
 
 The final Fact-checker reuses the same Fact-checker agent. It is a second graph node, not a seventh agent.
 
+## Why LangGraph
+
+LangGraph was chosen instead of n8n because the pipeline needs explicit Python control over each step. The workflow keeps shared typed state between agents, uses conditional routing for cancellation, failure, and fact-check revision loops, and integrates directly with local Ollama models and LangSmith. Individual nodes, routers, and services can also be tested automatically without a visual workflow runtime.
+
 ## Agent responsibilities
 
 | Agent | Model | Temperature | Role |
@@ -143,6 +159,19 @@ Model names, temperatures, and the 8192-token context length are configurable. O
 ## Shared state
 
 The LangGraph state stores generation inputs, research sources, outline, draft sections, fact-check results, revision counters, SEO metadata, progress, errors, cancellation status, and LangSmith identifiers. Nested structured data is validated with Pydantic and stored in serializable dictionaries. Secrets are never placed in pipeline state.
+
+## Research
+
+The Researcher uses the original topic as the first search query and runs at most three distinct queries. Failed or empty DDGS searches are retried. Successful query results are stored in a local cache for 24 hours. Search snippets are not treated as evidence: each candidate page must be downloaded, extracted, and checked for relevance and reliability before it can be used. Research downloads accept public HTTPS pages only.
+
+## Article detail view
+
+The article page has two tabs:
+
+- **Article** shows the title and body. Inline source citations are hidden in the browser view. Ordinary hyperlinks remain visible. One Sources section is shown at the end of the article.
+- **Technical details** shows SEO title, meta description, slug, keywords, tags, body word count, creation date, approval status, fact-check summary with expandable details, and the LangSmith trace when one is available.
+
+Citation hiding applies only to the rendered page. Downloaded Markdown keeps the original inline citations and Sources section.
 
 ## Fact-checking and revision loop
 
@@ -179,7 +208,7 @@ Failed or cancelled generations do not create successful article directories. Be
 
 ## Testing
 
-Automated tests mock Ollama, web search, and LangSmith. They do not require live model calls.
+Automated tests mock Ollama, web search, and LangSmith. They do not require live model calls. The current suite contains 122 tests.
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
@@ -216,7 +245,13 @@ LangSmith traces for both articles: `examples/langsmith-trace.txt`
 
 ## Retrospective
 
-See `examples/RETROSPECTIVE.md` for notes based on the implementation, test run, and live generation.
+All six agents were implemented and ran end to end. The Volcanoes article is the primary publishable example: it passed automated verification and was approved in human review. The Dark Elves article also passed automated verification, but it was rejected during human review because of leftover citation artifacts.
+
+The observed Volcanoes run took 496 seconds and the Dark Elves run took 745 seconds. Local model loading, sequential agent calls, and revision cycles make generation slow. DDGS search was unreliable at first; topic-first queries, retries, and a 24-hour cache improved later runs. Fact-checking became more practical after section-based revision and verification caching. The final length rule accepts a body within 15% of the selected target.
+
+Research downloads were restricted to public HTTPS pages, with DNS, SSRF, attachment, and content-type checks. Saved articles still require human approval or rejection. The current automated suite passed 122 tests with mocked external services.
+
+Remaining limitations include occasional malformed or non-clickable citation markers, dependence on reachable public pages, and fact-checking that can only compare claims with the collected source text. Automated verification does not guarantee that every generated statement is correct. A longer retrospective is in `examples/RETROSPECTIVE.md`.
 
 ## Known limitations
 
@@ -224,6 +259,7 @@ See `examples/RETROSPECTIVE.md` for notes based on the implementation, test run,
 - Web research depends on publicly reachable pages. Paywalled, blocked, or script-heavy sites are skipped.
 - Fact-checking is limited to the collected sources. It cannot prove facts that those sources do not contain.
 - Generation is sequential and can take a long time on local hardware, especially when larger models are loaded and unloaded.
+- Combined citation markers such as `[S2, S4]` and occasional malformed markers may remain in saved Markdown and are not always converted into clickable links.
 - The application stores articles only on the local filesystem.
 - Prompt instructions reduce prompt-injection risk, but they cannot completely prevent a model from following instructions hidden in webpage text. Research content is isolated as untrusted data, structured outputs are validated, and research models are not given shell, filesystem, credential, or unrestricted network tools.
 - Research downloads accept HTTPS pages only. HTTP URLs, private addresses, attachments, and unexpected content types are rejected.
