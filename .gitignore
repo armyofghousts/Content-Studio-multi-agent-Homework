@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Environment
+.env
+
+# Generated articles
+articles/
+
+# Logs
+logs/
+*.log
+
+# Caches and temporary files
+.cache/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini

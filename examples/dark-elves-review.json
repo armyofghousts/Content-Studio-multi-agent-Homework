@@ -1,0 +1,1050 @@
+{
+  "fact_check_results": {
+    "passed": true,
+    "claims": [
+      {
+        "claim": "The Dark Elves are one of three major Elven civilizations within Games Workshop’s Warhammer Fantasy universe.",
+        "section": "Introduction to the Dark Elves in Warhammer Fantasy",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "S1 confirms that there are three distinct kindreds: Dark Elves, High Elves, and Wood Elves.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Alongside the High Elves and Wood Elves, they represent a splintering of what was once a unified elven people",
+        "section": "Introduction to the Dark Elves in Warhammer Fantasy",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "S1 states that the sundering of the Elves was caused by a bitter civil war many thousands of years ago.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Known to themselves as the Druchii, these elves inhabit the desolate continent of Naggaroth",
+        "section": "Introduction to the Dark Elves in Warhammer Fantasy",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S4"
+        ],
+        "explanation": "S4 confirms that they refer to themselves as the Druchii and live in Naggaroth.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Unlike common depictions in fantasy literature, Dark Elves do not dwell underground nor possess dark skin; many sport pale complexions with raven black hair",
+        "section": "Introduction to the Dark Elves in Warhammer Fantasy",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S4"
+        ],
+        "explanation": "S4 confirms that they are not dark-skinned and often have pale skin with raven-black hair.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Considered by some to be the most purely evil race within the Warhammer World",
+        "section": "Introduction to the Dark Elves in Warhammer Fantasy",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S4"
+        ],
+        "explanation": "S4 states that many believe they are the most pure evil of all races in the Warhammer World.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "they are notorious for their cruel raids and disdain towards other races, particularly the High Elves",
+        "section": "Introduction to the Dark Elves in Warhammer Fantasy",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S4"
+        ],
+        "explanation": "S4 confirms that they are described as cruel, sadistic raiders with much disdain for all other races, especially their lighter kindred the High Elves.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elves' existence is intrinsically linked to a cataclysmic event known as the Sundering, which dramatically reshaped the elven people.",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S1 confirms that the sundering was caused by a bitter civil war many thousands of years ago, aligning with this claim.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Once a unified civilization, the elves fractured into three distinct kindreds: the Dark Elves, High Elves, and Wood Elves",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S1 explicitly states that the Elves split into three distinct kindreds: Dark Elves, High Elves, and Wood Elves.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Aenarion the Defender, the first Phoenix King, played a crucial role during this period by successfully thwarting the initial invasion of Chaos forces.",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 confirms that Aenarion the Defender was the first Phoenix King who thwarted the first great invasion of Chaos.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "He was married to Astariele the Everqueen, and they had two children: Yvraine and Morelion",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 confirms that Aenarion was married to Astariele the Everqueen who bore him two children, Yvraine and Morelion.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Astarielle’s murder during the war prompted Oakheart the Treekin to hide her children in the Gaen Vale.",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 confirms that Astarielle was murdered during the war, and Oakheart the Treekin took the children and hid them safe within the Gaen Vale.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Malekith, Aenarion's son with Morathi, would later become a formidable warrior, skilled general, and accomplished sorcerer",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 confirms that Malekith, Aenarion’s son with Morathi, became a formidable warrior, skilled general, and accomplished sorcerer.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Sundering resulted in the geographical dispersion of these kindreds.",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S1 confirms that the sundering caused a civil war, leading to the geographic separation of the elves.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The High Elves established themselves on the magical island of Ulthuan ",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S1 confirms that High Elves reside on the magical island of Ulthuan.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Wood Elves retreated into the forests of Athel Loren.",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S1 confirms that Wood Elves live in the forests of Athel Loren.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "In contrast, the Dark Elves migrated to and now inhabit Naggaroth, a desolate icy wilderness",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S1 confirms that Dark Elves inhabit the continent of Naggaroth, described as a desolate icy wilderness.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "They refer to themselves as the Druchii",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 confirms that Dark Elves call themselves the Druchii in most Warhammer fiction books.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "They are described as cruel, sadistic raiders with disdain for other races, particularly their High Elf kindred",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 confirms that Druchii are described as cruel, sadistic raiders with much disdain for all other races, especially their lighter kindred the High Elves.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elves are characterized by a culture built on misery, pain, and raiding activities.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 explicitly describes the Druchii as having a culture based on 'misery' and 'pain', and S4 supports this with descriptions of them being 'cruel, sadistic raiders'.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "This isn’t merely a preference; it's the foundation upon which their society is constructed.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this by stating that 'the very lifeblood of Druchii existence flows from suffering inflicted upon others', indicating that pain and misery are foundational to their society.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The very lifeblood of Druchii existence flows from suffering inflicted upon others.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is directly stated in S2, which describes the Druchii as a people whose society revolves around inflicting pain and suffering.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Their Black Arks and Corsair Fleets raid across the seas, enslaving those they encounter.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this by describing the Druchii as 'raiders' who engage in slaver activities.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elves view other races as subjects to be enslaved or destroyed, particularly the High Elves.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 explicitly states that the Druchii 'have much disdain for all other races, especially their lighter kindred the High Elves'.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "They harbor a deep disdain for all but their own kind.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 supports this by stating that the Druchii 'have much disdain for all other races', indicating they only value their own.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "They consider themselves superior and entitled to rule over others.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this by stating that the Druchii 'believe that the world loathes their existence' and view other races as subjects, implying a belief in superiority.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Druchii actively seek to despoil these rivals, fueling an ongoing conflict rooted in ancient grievances.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this by stating that the Druchii 'seek to claim the High Elf realms of Ulthuan', indicating a long-standing and active pursuit of despoiling their rivals.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elf obsession with pain and suffering permeates every aspect of their lives from combat rituals to entertainment.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this by describing the Druchii as 'sadistic' and stating that their culture is built on misery and pain.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Their sadistic nature isn't simply a matter of brutality; it is integral to their identity as a people striving for what they believe is rightfully theirs.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 supports this by stating that the Druchii are 'the most pure evil' and describe them as having a culture built on sadism.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Druchii see the world as inherently hostile towards them and justify their actions through this lens.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this by stating that the Druchii 'believe that the world loathes their existence', which justifies their violent behavior.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Perpetuating a cycle of violence and oppression that defines their culture.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 supports this by describing the Druchii as 'cruel, sadistic raiders' who engage in ongoing conflict with other races.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Malekith’s reign has been one defined by blood, terror, and an iron-fisted rule enforced through assassination and subterfuge",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'Malekith's long reign has been one of blood and terror, of iron-fisted rule backed by assassination and subterfuge.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "He commands unwavering authority over Naggaroth, even as he courts the opinions of Dreadlords to amuse himself",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'The Witch King may court the opinions of the Dreadlords who bask in his reflected glory, but only when it amuses him to do so.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Few nobles in Naggaroth do not claim descent from Malekith’s line",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'So long has Malekith lived -- and so generous has he been with his blood - that few of Naggaroth's nobles do no claim descent from his line.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elves record time through epochs of Malekith's rule rather than the traditional High Elf calendar",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'The Dark Elves record time through epochs of Malekith's rule rather than the traditional High Elf calendar.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "His will guides the Naggarothi onward to their dark destiny",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'His will, and his will alone, guides the Naggarothi onward to their dark destiny.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elves have repeatedly attacked Ulthuan in an attempt to claim their birthright",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'At Malekith's command, the Dark Elves have brought war to hated Ulthuan many times, their goal to claim by arms...' ",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Aenarion is celebrated for successfully thwarting the initial invasion of Chaos",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S4 which states that 'Aenarion the Defender was the first Phoenix King and thwarted the first great invasion of Chaos.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Recognized as Asuryan's chosen",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'Aenarion is recognized as the chosen of Asuryan by Caledor Dragontamer and becomes the first Phoenix King.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "He defended the Shrine of Asuryan against this chaotic onslaught",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'Aenarion defends the Shrine of Asuryan against the first Great Chaos Invasion.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "He became known as the Phoenix King",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S4 which states that 'Aenarion the Defender was the first Phoenix King.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Aenarion married the Everqueen Astarielle, and they had two children: Yvraine and Morelion",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S4 which states that 'Astariele the Everqueen bore Aenarion two children, Yvraine and Morelion.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Later in life, Aenarion fell deeply in love with an Elven seeress named Morathi, who bore him Malekith",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S4 which states that 'Malekith, Aenarion's son with Morathi...' ",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Under the tutelage of both his father and mother, Malekith became a formidable warrior, skilled general, and accomplished sorcerer",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S4 which states that 'Malekith, Aenarion's son with Morathi, became a formidable warrior, skilled general, and accomplished sorcerer.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The history of the Dark Elves, or Druchii as they call themselves, is formally divided into two major ages: the Age of Endless Glory and the Age of Betrayal.",
+        "section": "The Dark Elf Timeline: Ages of Glory and Betrayal",
+        "section_id": "timeline",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This claim is supported by S5, which states that 'The Dark Elves of the Warhammer universe have a timeline divided into two major ages: the Age of Endless Glory and the Age of Betrayal.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Dark Elf timekeeping revolves around epochs of Malekith’s rule, rather than traditional High Elf calendars",
+        "section": "The Dark Elf Timeline: Ages of Glory and Betrayal",
+        "section_id": "timeline",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This claim is supported by S5, which states that 'The Dark Elves record time through epochs of Malekith's rule rather than the traditional High Elf calendar.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "A significant event marking this timeline is Aenarion's defense against the first Great Chaos Invasion in year I, 1 (-4500 IC).",
+        "section": "The Dark Elf Timeline: Ages of Glory and Betrayal",
+        "section_id": "timeline",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This claim is supported by S5, which states that 'Aenarion defends the Shrine of Asuryan against the first Great Chaos Invasion, which occurs in the year I, 1 (-4500 IC).'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Aenarion is recognized as the chosen of Asuryan by Caledor Dragontamer and becomes the first Phoenix King.",
+        "section": "The Dark Elf Timeline: Ages of Glory and Betrayal",
+        "section_id": "timeline",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This claim is supported by S5, which states that 'Aenarion is recognized as the chosen of Asuryan by Caledor Dragontamer and becomes the first Phoenix King.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The war with Chaos intensified starting from year I, 3 (-4497 IC), when Elf Dragonriders initiated attacks against the enemy.",
+        "section": "The Dark Elf Timeline: Ages of Glory and Betrayal",
+        "section_id": "timeline",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This claim is supported by S5, which states that 'The war against Chaos begins in earnest during the year I, 3 (-4497 IC) as Elf Dragonriders from Caledor take the fight to the enemy.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Aenarion later married Astarielle, the Everqueen, and together they had two children: Yvraine and Morelion",
+        "section": "The Dark Elf Timeline: Ages of Glory and Betrayal",
+        "section_id": "timeline",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This claim is supported by S5, which states that 'Aenarion marries the Everqueen Astarielle and they have two children: Yvraine and Morelion.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elves remain a pivotal and complex race within the Warhammer universe, defined by their history of conflict and cultural uniqueness.",
+        "section": "Conclusion: The Enduring Legacy of Dark Elves in Warhammer",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is a general statement that aligns with the overall portrayal of Dark Elves in the sources.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Their distinctive culture—characterized by cruelty, sadism, and raiding [S2, S4]—sets them apart from other races, particularly the High Elves whom they disdain [S4].",
+        "section": "Conclusion: The Enduring Legacy of Dark Elves in Warhammer",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "Sources S2 and S4 explicitly describe the Druchii as cruel, sadistic raiders who despise High Elves.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "As one of three major elven civilizations within Warhammer Fantasy [S1], their legacy is inextricably linked to events like the Sundering [S1] and shaped by figures such as Aenarion and Malekith [S5].",
+        "section": "Conclusion: The Enduring Legacy of Dark Elves in Warhammer",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "Source S1 confirms that there are three elven civilizations, including the Dark Elves. Source S5 supports the role of Aenarion and Malekith.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Druchii’s enduring presence ensures a continued role in shaping conflicts across the Warhammer World [S4].",
+        "section": "Conclusion: The Enduring Legacy of Dark Elves in Warhammer",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "Source S4 supports that the Druchii are active participants in conflict within the Warhammer World.",
+        "suggested_correction": ""
+      }
+    ],
+    "issues": [],
+    "missing_citations": [],
+    "invalid_source_ids": [],
+    "revision_feedback": "",
+    "revision_items": [],
+    "sections_to_revise": [],
+    "verification_stats": {
+      "supported_claims": 53,
+      "unsupported_claims": 0,
+      "contradicted_claims": 0,
+      "modified_sections": 1,
+      "reused_results": 5,
+      "verification_duration_seconds": 35.69
+    }
+  },
+  "final_verification_result": {
+    "passed": true,
+    "claims": [
+      {
+        "claim": "The Dark Elves are one of three major Elven civilizations within Games Workshop’s Warhammer Fantasy universe.",
+        "section": "Introduction to the Dark Elves in Warhammer Fantasy",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "S1 confirms that there are three distinct kindreds: Dark Elves, High Elves, and Wood Elves.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Alongside the High Elves and Wood Elves, they represent a splintering of what was once a unified elven people",
+        "section": "Introduction to the Dark Elves in Warhammer Fantasy",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "S1 states that the sundering of the Elves was caused by a bitter civil war many thousands of years ago.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Known to themselves as the Druchii, these elves inhabit the desolate continent of Naggaroth",
+        "section": "Introduction to the Dark Elves in Warhammer Fantasy",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S4"
+        ],
+        "explanation": "S4 confirms that they refer to themselves as the Druchii and live in Naggaroth.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Unlike common depictions in fantasy literature, Dark Elves do not dwell underground nor possess dark skin; many sport pale complexions with raven black hair",
+        "section": "Introduction to the Dark Elves in Warhammer Fantasy",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S4"
+        ],
+        "explanation": "S4 confirms that they are not dark-skinned and often have pale skin with raven-black hair.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Considered by some to be the most purely evil race within the Warhammer World",
+        "section": "Introduction to the Dark Elves in Warhammer Fantasy",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S4"
+        ],
+        "explanation": "S4 states that many believe they are the most pure evil of all races in the Warhammer World.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "they are notorious for their cruel raids and disdain towards other races, particularly the High Elves",
+        "section": "Introduction to the Dark Elves in Warhammer Fantasy",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S4"
+        ],
+        "explanation": "S4 confirms that they are described as cruel, sadistic raiders with much disdain for all other races, especially their lighter kindred the High Elves.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elves' existence is intrinsically linked to a cataclysmic event known as the Sundering, which dramatically reshaped the elven people.",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S1 confirms that the sundering was caused by a bitter civil war many thousands of years ago, aligning with this claim.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Once a unified civilization, the elves fractured into three distinct kindreds: the Dark Elves, High Elves, and Wood Elves",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S1 explicitly states that the Elves split into three distinct kindreds: Dark Elves, High Elves, and Wood Elves.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Aenarion the Defender, the first Phoenix King, played a crucial role during this period by successfully thwarting the initial invasion of Chaos forces.",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 confirms that Aenarion the Defender was the first Phoenix King who thwarted the first great invasion of Chaos.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "He was married to Astariele the Everqueen, and they had two children: Yvraine and Morelion",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 confirms that Aenarion was married to Astariele the Everqueen who bore him two children, Yvraine and Morelion.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Astarielle’s murder during the war prompted Oakheart the Treekin to hide her children in the Gaen Vale.",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 confirms that Astarielle was murdered during the war, and Oakheart the Treekin took the children and hid them safe within the Gaen Vale.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Malekith, Aenarion's son with Morathi, would later become a formidable warrior, skilled general, and accomplished sorcerer",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 confirms that Malekith, Aenarion’s son with Morathi, became a formidable warrior, skilled general, and accomplished sorcerer.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Sundering resulted in the geographical dispersion of these kindreds.",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S1 confirms that the sundering caused a civil war, leading to the geographic separation of the elves.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The High Elves established themselves on the magical island of Ulthuan ",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S1 confirms that High Elves reside on the magical island of Ulthuan.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Wood Elves retreated into the forests of Athel Loren.",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S1 confirms that Wood Elves live in the forests of Athel Loren.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "In contrast, the Dark Elves migrated to and now inhabit Naggaroth, a desolate icy wilderness",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S1 confirms that Dark Elves inhabit the continent of Naggaroth, described as a desolate icy wilderness.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "They refer to themselves as the Druchii",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 confirms that Dark Elves call themselves the Druchii in most Warhammer fiction books.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "They are described as cruel, sadistic raiders with disdain for other races, particularly their High Elf kindred",
+        "section": "Historical Background and the Sundering of the Elves",
+        "section_id": "history",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 confirms that Druchii are described as cruel, sadistic raiders with much disdain for all other races, especially their lighter kindred the High Elves.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elves are characterized by a culture built on misery, pain, and raiding activities.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 explicitly describes the Druchii as having a culture based on 'misery' and 'pain', and S4 supports this with descriptions of them being 'cruel, sadistic raiders'.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "This isn’t merely a preference; it's the foundation upon which their society is constructed.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this by stating that 'the very lifeblood of Druchii existence flows from suffering inflicted upon others', indicating that pain and misery are foundational to their society.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The very lifeblood of Druchii existence flows from suffering inflicted upon others.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is directly stated in S2, which describes the Druchii as a people whose society revolves around inflicting pain and suffering.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Their Black Arks and Corsair Fleets raid across the seas, enslaving those they encounter.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this by describing the Druchii as 'raiders' who engage in slaver activities.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elves view other races as subjects to be enslaved or destroyed, particularly the High Elves.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 explicitly states that the Druchii 'have much disdain for all other races, especially their lighter kindred the High Elves'.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "They harbor a deep disdain for all but their own kind.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 supports this by stating that the Druchii 'have much disdain for all other races', indicating they only value their own.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "They consider themselves superior and entitled to rule over others.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this by stating that the Druchii 'believe that the world loathes their existence' and view other races as subjects, implying a belief in superiority.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Druchii actively seek to despoil these rivals, fueling an ongoing conflict rooted in ancient grievances.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this by stating that the Druchii 'seek to claim the High Elf realms of Ulthuan', indicating a long-standing and active pursuit of despoiling their rivals.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elf obsession with pain and suffering permeates every aspect of their lives from combat rituals to entertainment.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this by describing the Druchii as 'sadistic' and stating that their culture is built on misery and pain.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Their sadistic nature isn't simply a matter of brutality; it is integral to their identity as a people striving for what they believe is rightfully theirs.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 supports this by stating that the Druchii are 'the most pure evil' and describe them as having a culture built on sadism.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Druchii see the world as inherently hostile towards them and justify their actions through this lens.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this by stating that the Druchii 'believe that the world loathes their existence', which justifies their violent behavior.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Perpetuating a cycle of violence and oppression that defines their culture.",
+        "section": "Dark Elf Society: A Culture of Sadism and Raiding",
+        "section_id": "culture",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S4 supports this by describing the Druchii as 'cruel, sadistic raiders' who engage in ongoing conflict with other races.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Malekith’s reign has been one defined by blood, terror, and an iron-fisted rule enforced through assassination and subterfuge",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'Malekith's long reign has been one of blood and terror, of iron-fisted rule backed by assassination and subterfuge.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "He commands unwavering authority over Naggaroth, even as he courts the opinions of Dreadlords to amuse himself",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'The Witch King may court the opinions of the Dreadlords who bask in his reflected glory, but only when it amuses him to do so.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Few nobles in Naggaroth do not claim descent from Malekith’s line",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'So long has Malekith lived -- and so generous has he been with his blood - that few of Naggaroth's nobles do no claim descent from his line.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elves record time through epochs of Malekith's rule rather than the traditional High Elf calendar",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'The Dark Elves record time through epochs of Malekith's rule rather than the traditional High Elf calendar.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "His will guides the Naggarothi onward to their dark destiny",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'His will, and his will alone, guides the Naggarothi onward to their dark destiny.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elves have repeatedly attacked Ulthuan in an attempt to claim their birthright",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'At Malekith's command, the Dark Elves have brought war to hated Ulthuan many times, their goal to claim by arms...' ",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Aenarion is celebrated for successfully thwarting the initial invasion of Chaos",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S4 which states that 'Aenarion the Defender was the first Phoenix King and thwarted the first great invasion of Chaos.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Recognized as Asuryan's chosen",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'Aenarion is recognized as the chosen of Asuryan by Caledor Dragontamer and becomes the first Phoenix King.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "He defended the Shrine of Asuryan against this chaotic onslaught",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S5 which states that 'Aenarion defends the Shrine of Asuryan against the first Great Chaos Invasion.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "He became known as the Phoenix King",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S4 which states that 'Aenarion the Defender was the first Phoenix King.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Aenarion married the Everqueen Astarielle, and they had two children: Yvraine and Morelion",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S4 which states that 'Astariele the Everqueen bore Aenarion two children, Yvraine and Morelion.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Later in life, Aenarion fell deeply in love with an Elven seeress named Morathi, who bore him Malekith",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S4 which states that 'Malekith, Aenarion's son with Morathi...' ",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Under the tutelage of both his father and mother, Malekith became a formidable warrior, skilled general, and accomplished sorcerer",
+        "section": "Important Figures in Dark Elf History: Malekith and Aenarion",
+        "section_id": "key-figures",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is supported by S4 which states that 'Malekith, Aenarion's son with Morathi, became a formidable warrior, skilled general, and accomplished sorcerer.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The history of the Dark Elves, or Druchii as they call themselves, is formally divided into two major ages: the Age of Endless Glory and the Age of Betrayal.",
+        "section": "The Dark Elf Timeline: Ages of Glory and Betrayal",
+        "section_id": "timeline",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This claim is supported by S5, which states that 'The Dark Elves of the Warhammer universe have a timeline divided into two major ages: the Age of Endless Glory and the Age of Betrayal.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Dark Elf timekeeping revolves around epochs of Malekith’s rule, rather than traditional High Elf calendars",
+        "section": "The Dark Elf Timeline: Ages of Glory and Betrayal",
+        "section_id": "timeline",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This claim is supported by S5, which states that 'The Dark Elves record time through epochs of Malekith's rule rather than the traditional High Elf calendar.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "A significant event marking this timeline is Aenarion's defense against the first Great Chaos Invasion in year I, 1 (-4500 IC).",
+        "section": "The Dark Elf Timeline: Ages of Glory and Betrayal",
+        "section_id": "timeline",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This claim is supported by S5, which states that 'Aenarion defends the Shrine of Asuryan against the first Great Chaos Invasion, which occurs in the year I, 1 (-4500 IC).'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Aenarion is recognized as the chosen of Asuryan by Caledor Dragontamer and becomes the first Phoenix King.",
+        "section": "The Dark Elf Timeline: Ages of Glory and Betrayal",
+        "section_id": "timeline",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This claim is supported by S5, which states that 'Aenarion is recognized as the chosen of Asuryan by Caledor Dragontamer and becomes the first Phoenix King.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The war with Chaos intensified starting from year I, 3 (-4497 IC), when Elf Dragonriders initiated attacks against the enemy.",
+        "section": "The Dark Elf Timeline: Ages of Glory and Betrayal",
+        "section_id": "timeline",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This claim is supported by S5, which states that 'The war against Chaos begins in earnest during the year I, 3 (-4497 IC) as Elf Dragonriders from Caledor take the fight to the enemy.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Aenarion later married Astarielle, the Everqueen, and together they had two children: Yvraine and Morelion",
+        "section": "The Dark Elf Timeline: Ages of Glory and Betrayal",
+        "section_id": "timeline",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This claim is supported by S5, which states that 'Aenarion marries the Everqueen Astarielle and they have two children: Yvraine and Morelion.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Dark Elves remain a pivotal and complex race within the Warhammer universe, defined by their history of conflict and cultural uniqueness.",
+        "section": "Conclusion: The Enduring Legacy of Dark Elves in Warhammer",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "This is a general statement that aligns with the overall portrayal of Dark Elves in the sources.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Their distinctive culture—characterized by cruelty, sadism, and raiding [S2, S4]—sets them apart from other races, particularly the High Elves whom they disdain [S4].",
+        "section": "Conclusion: The Enduring Legacy of Dark Elves in Warhammer",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "Sources S2 and S4 explicitly describe the Druchii as cruel, sadistic raiders who despise High Elves.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "As one of three major elven civilizations within Warhammer Fantasy [S1], their legacy is inextricably linked to events like the Sundering [S1] and shaped by figures such as Aenarion and Malekith [S5].",
+        "section": "Conclusion: The Enduring Legacy of Dark Elves in Warhammer",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "Source S1 confirms that there are three elven civilizations, including the Dark Elves. Source S5 supports the role of Aenarion and Malekith.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The Druchii’s enduring presence ensures a continued role in shaping conflicts across the Warhammer World [S4].",
+        "section": "Conclusion: The Enduring Legacy of Dark Elves in Warhammer",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "Source S4 supports that the Druchii are active participants in conflict within the Warhammer World.",
+        "suggested_correction": ""
+      }
+    ],
+    "issues": [],
+    "missing_citations": [],
+    "invalid_source_ids": [],
+    "revision_feedback": "",
+    "revision_items": [],
+    "sections_to_revise": [],
+    "verification_stats": {
+      "supported_claims": 53,
+      "unsupported_claims": 0,
+      "contradicted_claims": 0,
+      "modified_sections": 0,
+      "reused_results": 6,
+      "verification_duration_seconds": 0.02
+    }
+  },
+  "revision_count": 3,
+  "revision_history": [
+    {
+      "revision": 1,
+      "feedback": "Section ID: history\nOriginal claim: Following this devastating loss, he fell in love with Morathi, a seeress rescued from Slaanesh's forces, ultimately fathering Malekith with her – a figure who would later play a pivotal role in the Dark Elves’ separation\nVerification status: unsupported\nReason: S4 does not mention Morathi being rescued from Slaanesh's forces or that Aenarion fell in love with her, nor is there any direct link to Malekith’s role in the Dark Elves’ separation.\nRelevant source evidence: S4: The Dark Elves in the Warhammer Fantasy universe are a race of harsh, warlike, and vicious Elves.; They do not dwell underground nor are they dark-skinned; many are pale-skinned with raven black hair.; They refer to themselves as the Druchii in most Warhammer fiction books.; They live in the land of Naggaroth.; The Druchii are described as cruel, sadistic raiders with much disdain for other races, especially their lighter kindred the High Elves.; Many believe they are the most pure evil of all races in the Warhammer World.; Their Warhammer 40,000 analogue is the Dark Eldar.; The High Elves were once a unified race living in the island kingdom of Ulthuan.; Aenarion the Defender was the first Phoenix King and thwarted the first great invasion of Chaos.; Astariele the Everqueen bore Aenarion two children, Yvraine and Morelion.; Astarielle was murdered during the war, and Oakheart the Treekin hid her children in the Gaen Vale.; Malekith, Aenarion's son with Morathi, became a formidable warrior, skilled general, and accomplished sorcerer. Excerpt: Template:In-universe In Games Workshop's Warhammer Fantasy fictional universe , the Dark Elves are a race of harsh, warlike and vicious Elves . Unlike Dark Elves in most of modern fantasy fiction, Warhammer's Dark Elves do not dwell underground, nor are they dark-skinned; instead many of them are pale skinned and have raven black hair. They call themselves the Druchii in most Warhammer fiction books. They live in the land of Naggaroth .\nThe Druchii are cruel, sadistic raiders with much disdai...\nSuggested correction or removal: Remove this claim if it cannot be corrected using the existing evidence.\n\nSection ID: history\nOriginal claim: This harsh environment has profoundly shaped their culture and solidified their reputation for ruthlessness\nVerification status: unsupported\nReason: No source explicitly states that Naggaroth's harsh environment has shaped Dark Elf culture or solidified their reputation for ruthlessness.\nRelevant source evidence: S4: The Dark Elves in the Warhammer Fantasy universe are a race of harsh, warlike, and vicious Elves.; They do not dwell underground nor are they dark-skinned; many are pale-skinned with raven black hair.; They refer to themselves as the Druchii in most Warhammer fiction books.; They live in the land of Naggaroth.; The Druchii are described as cruel, sadistic raiders with much disdain for other races, especially their lighter kindred the High Elves.; Many believe they are the most pure evil of all races in the Warhammer World.; Their Warhammer 40,000 analogue is the Dark Eldar.; The High Elves were once a unified race living in the island kingdom of Ulthuan.; Aenarion the Defender was the first Phoenix King and thwarted the first great invasion of Chaos.; Astariele the Everqueen bore Aenarion two children, Yvraine and Morelion.; Astarielle was murdered during the war, and Oakheart the Treekin hid her children in the Gaen Vale.; Malekith, Aenarion's son with Morathi, became a formidable warrior, skilled general, and accomplished sorcerer. Excerpt: Template:In-universe In Games Workshop's Warhammer Fantasy fictional universe , the Dark Elves are a race of harsh, warlike and vicious Elves . Unlike Dark Elves in most of modern fantasy fiction, Warhammer's Dark Elves do not dwell underground, nor are they dark-skinned; instead many of them are pale skinned and have raven black hair. They call themselves the Druchii in most Warhammer fiction books. They live in the land of Naggaroth .\nThe Druchii are cruel, sadistic raiders with much disdai...\nSuggested correction or removal: Remove this claim if it cannot be corrected using the existing evidence.\n\nSection ID: culture\nOriginal claim: Unverified article sentence: This belief stems from a sense that they are rightful heirs to what is now Ulthuan—the realm of the High Elves.\nVerification status: unsupported\nReason: The article sentence was not covered by a verification result.\nRelevant source evidence: None provided.\nSuggested correction or removal: Remove this sentence if it cannot be supported by existing evidence.\n\nSection ID: key-figures\nOriginal claim: Aenarion stands in stark contrast to his son.\nVerification status: unsupported\nReason: This is not supported by any source. The claim is a comparative statement that lacks direct evidence from the research.\nRelevant source evidence: S1: Warhammer Fantasy (later renamed Warhammer: The Old World) is a fictional fantasy universe created by Games Workshop.; The setting includes races such as humans, high elves, dark elves, wood elves, dwarfs, undead, orcs, lizardmen, and other creatures familiar to many fantasy/role-playing settings.; Warhammer Fantasy draws inspiration from Tolkien's Middle-earth, Robert E. Howard's Conan the Barbarian, Michael Moorcock's Elric of Melniboné, and real-world history, particularly European history.; The Warhammer World is populated with a variety of races including dark elves, which are part of the setting's lore.; The Elves were created by the Old Ones, star-travelling gods responsible for most of the setting's sentient races.; Elves were the first civilized race to walk the Warhammer world.; The Elves split into three distinct kindreds: Dark Elves, High Elves, and Wood Elves.; Dark Elves inhabit the continent of Naggaroth, described as a desolate icy wilderness.; High Elves reside on the magical island of Ulthuan (analogous to Atlantis).; Wood Elves live in the forests of Athel Loren in the Old World.; The sundering of the Elves was caused by a bitter civil war many thousands of years ago.; The Warhammer elves were inspired by Poul Anderson's works including Three Hearts and Three Lions and The Broken Sword. Excerpt: Warhammer Fantasy (later renamed Warhammer: The Old World ) is a fictional fantasy universe created by Games Workshop and used in many of its games, including the table top wargame Warhammer (originally Warhammer Fantasy Battle), the Warhammer Fantasy Roleplay (WFRP) pen-and-paper role-playing game , and a number of video games: the MMORPG Warhammer Online: Age of Reckoning , the strategy games Total War: Warhammer , Total War: Warhammer II , Total War: Warhammer III , and the two first-perso... | S2: The Dark Elves, also known as the Druchii or Naggarothi, are one of the three major Elven civilizations in the Warhammer universe.; They are ruled by the Witch King Malekith and reside on the continent of Naggaroth.; The Druchii are described as raiders, slavers, and heartless reavers who seek to despoil and conquer other races.; Their goal is to claim the High Elf realms of Ulthuan, which they consider their rightful inheritance.; The Dark Elves believe that the world loathes their existence and view all others as subjects to be enslaved or destroyed.; They are portrayed as sadistic, with a culture built on misery and pain.; The history of the Druchii includes the collapse of the Old Ones' star gate, which allowed Chaos into the world, leading to conflict and decline among the Elves.; The Dark Elves of the Warhammer universe faced an invasion by Chaos Daemons, which led to a significant conflict known as the Age of Endless Glory.; Aenarion the Defender is described as the greatest Elf hero who awakened the warlike nature of the Elves and became known as the 'Phoenix King' after surviving a ritual sacrifice in the sacred fire of Asuryan.; Aenarion's survival and transformation into the Phoenix King granted him immense power, inspiring courage among the Elves and causing Daemons to cower.; Caledor, the Dragontamer, joined Aenarion's cause with his Dragon riders and contributed significantly to the Elves' war effort against the Daemons.; Caledor devised a plan to create a magical vortex to siphon away Daemon power back into the Realm of Chaos. Excerpt: \" There are not enough words in your simple tongue to express our hatred for them, Human . Killers, despoilers, slavers and thieves we name them, but not one of these oft-earned titles begins to describe the depths of their depravity. They have neither mercy nor honour. They roam and kill in darkness called up by their foul sorceries. They are so base as to specifically target children for their depredations. The capricious folk of Ulthuan claim that they are their despised kin, exiled long a... | S3: The Dark Elves (Druchii) are a race from the Total War: Warhammer II game.; They have six playable factions led by different Legendary Lords.; Dark Elves dwell in Naggaroth after being exiled from Ulthuan.; Their military consists of elite troops, hydras, and other beasts.; They sail using Black Arks to take slaves for economic gain or sacrifice to their gods.; In gameplay, Dark Elves focus on elite infantry, cavalry, spellcasters, and hydras.; Dark Elf armies gain bonuses after inflicting damage in battle.; Slaves are a resource that boosts the economy but reduces public order.; Black Arks function as powerful naval units for recruiting at sea.; Rites allow bonuses when slaves are sacrificed.; Dark Elf lords can acquire Names of Power with varying effects.; Lords have loyalty stats, which may cause rebellion and offer items to high loyalty lords. Excerpt: The Dark Elves are a race introduced in Total War: Warhammer II . They have six playable factions, each led by a different Legendary Lord .\nThe Dark Elves are a sadistic, cruel race who dwell in the cold, bleak land of Naggaroth after long ago being exiled from Ulthuan . The Dark Elf military consists of small numbers of highly-disciplined elite troops which march to war alongside hydras and other beasts. The Dark Elves sail the seas in huge Black Arks , taking slaves to boost their economy,...\nSuggested correction or removal: Remove this claim if it cannot be corrected using the existing evidence.\n\nSection ID: key-figures\nOriginal claim: Following Astarielle’s murder, he drew the Sword of Khaine and waged war on chaos.\nVerification status: unsupported\nReason: This is not supported by any source. The claim about drawing the Sword of Khaine after Astarielle’s murder lacks direct evidence from the research.\nRelevant source evidence: S1: Warhammer Fantasy (later renamed Warhammer: The Old World) is a fictional fantasy universe created by Games Workshop.; The setting includes races such as humans, high elves, dark elves, wood elves, dwarfs, undead, orcs, lizardmen, and other creatures familiar to many fantasy/role-playing settings.; Warhammer Fantasy draws inspiration from Tolkien's Middle-earth, Robert E. Howard's Conan the Barbarian, Michael Moorcock's Elric of Melniboné, and real-world history, particularly European history.; The Warhammer World is populated with a variety of races including dark elves, which are part of the setting's lore.; The Elves were created by the Old Ones, star-travelling gods responsible for most of the setting's sentient races.; Elves were the first civilized race to walk the Warhammer world.; The Elves split into three distinct kindreds: Dark Elves, High Elves, and Wood Elves.; Dark Elves inhabit the continent of Naggaroth, described as a desolate icy wilderness.; High Elves reside on the magical island of Ulthuan (analogous to Atlantis).; Wood Elves live in the forests of Athel Loren in the Old World.; The sundering of the Elves was caused by a bitter civil war many thousands of years ago.; The Warhammer elves were inspired by Poul Anderson's works including Three Hearts and Three Lions and The Broken Sword. Excerpt: Warhammer Fantasy (later renamed Warhammer: The Old World ) is a fictional fantasy universe created by Games Workshop and used in many of its games, including the table top wargame Warhammer (originally Warhammer Fantasy Battle), the Warhammer Fantasy Roleplay (WFRP) pen-and-paper role-playing game , and a number of video games: the MMORPG Warhammer Online: Age of Reckoning , the strategy games Total War: Warhammer , Total War: Warhammer II , Total War: Warhammer III , and the two first-perso... | S2: The Dark Elves, also known as the Druchii or Naggarothi, are one of the three major Elven civilizations in the Warhammer universe.; They are ruled by the Witch King Malekith and reside on the continent of Naggaroth.; The Druchii are described as raiders, slavers, and heartless reavers who seek to despoil and conquer other races.; Their goal is to claim the High Elf realms of Ulthuan, which they consider their rightful inheritance.; The Dark Elves believe that the world loathes their existence and view all others as subjects to be enslaved or destroyed.; They are portrayed as sadistic, with a culture built on misery and pain.; The history of the Druchii includes the collapse of the Old Ones' star gate, which allowed Chaos into the world, leading to conflict and decline among the Elves.; The Dark Elves of the Warhammer universe faced an invasion by Chaos Daemons, which led to a significant conflict known as the Age of Endless Glory.; Aenarion the Defender is described as the greatest Elf hero who awakened the warlike nature of the Elves and became known as the 'Phoenix King' after surviving a ritual sacrifice in the sacred fire of Asuryan.; Aenarion's survival and transformation into the Phoenix King granted him immense power, inspiring courage among the Elves and causing Daemons to cower.; Caledor, the Dragontamer, joined Aenarion's cause with his Dragon riders and contributed significantly to the Elves' war effort against the Daemons.; Caledor devised a plan to create a magical vortex to siphon away Daemon power back into the Realm of Chaos. Excerpt: \" There are not enough words in your simple tongue to express our hatred for them, Human . Killers, despoilers, slavers and thieves we name them, but not one of these oft-earned titles begins to describe the depths of their depravity. They have neither mercy nor honour. They roam and kill in darkness called up by their foul sorceries. They are so base as to specifically target children for their depredations. The capricious folk of Ulthuan claim that they are their despised kin, exiled long a... | S3: The Dark Elves (Druchii) are a race from the Total War: Warhammer II game.; They have six playable factions led by different Legendary Lords.; Dark Elves dwell in Naggaroth after being exiled from Ulthuan.; Their military consists of elite troops, hydras, and other beasts.; They sail using Black Arks to take slaves for economic gain or sacrifice to their gods.; In gameplay, Dark Elves focus on elite infantry, cavalry, spellcasters, and hydras.; Dark Elf armies gain bonuses after inflicting damage in battle.; Slaves are a resource that boosts the economy but reduces public order.; Black Arks function as powerful naval units for recruiting at sea.; Rites allow bonuses when slaves are sacrificed.; Dark Elf lords can acquire Names of Power with varying effects.; Lords have loyalty stats, which may cause rebellion and offer items to high loyalty lords. Excerpt: The Dark Elves are a race introduced in Total War: Warhammer II . They have six playable factions, each led by a different Legendary Lord .\nThe Dark Elves are a sadistic, cruel race who dwell in the cold, bleak land of Naggaroth after long ago being exiled from Ulthuan . The Dark Elf military consists of small numbers of highly-disciplined elite troops which march to war alongside hydras and other beasts. The Dark Elves sail the seas in huge Black Arks , taking slaves to boost their economy,...\nSuggested correction or removal: Remove this claim if it cannot be corrected using the existing evidence.\n\nSection ID: key-figures\nOriginal claim: Unverified article sentence: The history of the Dark Elves is profoundly shaped by two key figures: Malekith, the current Witch King, and his father, Aenarion the Defender.\nVerification status: unsupported\nReason: The article sentence was not covered by a verification result.\nRelevant source evidence: None provided.\nSuggested correction or removal: Remove this sentence if it cannot be supported by existing evidence.\n\nSection ID: timeline\nOriginal claim: Unverified article sentence: The 'Age of Glory' aligns with the reign of Phoenix King Aenarion and marks a period before Malekith’s insurrection against the High Elves.\nVerification status: unsupported\nReason: The article sentence was not covered by a verification result.\nRelevant source evidence: None provided.\nSuggested correction or removal: Remove this sentence if it cannot be supported by existing evidence.\n\nSection ID: timeline\nOriginal claim: Unverified article sentence: This victory established him as a chosen figure by Asuryan and solidified his role as Phoenix King.\nVerification status: unsupported\nReason: The article sentence was not covered by a verification result.\nRelevant source evidence: None provided.\nSuggested correction or removal: Remove this sentence if it cannot be supported by existing evidence.\n\nCorrect or remove every unsupported or contradicted claim. Remove a claim when the existing evidence cannot support it. Do not rewrite already verified sections.",
+      "sections": [
+        "history",
+        "culture",
+        "key-figures",
+        "timeline"
+      ]
+    },
+    {
+      "revision": 2,
+      "feedback": "Section ID: history\nOriginal claim: Unverified article sentence: This division was born from a bitter civil war that occurred thousands of years ago.\nVerification status: unsupported\nReason: The article sentence was not covered by a verification result.\nRelevant source evidence: None provided.\nSuggested correction or removal: Remove this sentence if it cannot be supported by existing evidence.\n\nSection ID: key-figures\nOriginal claim: Unverified article sentence: The history of the Dark Elves is profoundly shaped by two key figures: Malekith, the current Witch King, and his father, Aenarion the Defender.\nVerification status: unsupported\nReason: The article sentence was not covered by a verification result.\nRelevant source evidence: None provided.\nSuggested correction or removal: Remove this sentence if it cannot be supported by existing evidence.\n\nCorrect or remove every unsupported or contradicted claim. Remove a claim when the existing evidence cannot support it. Do not rewrite already verified sections.",
+      "sections": [
+        "history",
+        "key-figures"
+      ]
+    },
+    {
+      "revision": 3,
+      "feedback": "Section ID: key-figures\nOriginal claim: Even setbacks are viewed as opportunities for Malekith, who has achieved immortality [S5].\nVerification status: unsupported\nReason: The claim that 'Malekith has achieved immortality' is not explicitly supported by S5.\nRelevant source evidence: S1: Warhammer Fantasy (later renamed Warhammer: The Old World) is a fictional fantasy universe created by Games Workshop.; The setting includes races such as humans, high elves, dark elves, wood elves, dwarfs, undead, orcs, lizardmen, and other creatures familiar to many fantasy/role-playing settings.; Warhammer Fantasy draws inspiration from Tolkien's Middle-earth, Robert E. Howard's Conan the Barbarian, Michael Moorcock's Elric of Melniboné, and real-world history, particularly European history.; The Warhammer World is populated with a variety of races including dark elves, which are part of the setting's lore.; The Elves were created by the Old Ones, star-travelling gods responsible for most of the setting's sentient races.; Elves were the first civilized race to walk the Warhammer world.; The Elves split into three distinct kindreds: Dark Elves, High Elves, and Wood Elves.; Dark Elves inhabit the continent of Naggaroth, described as a desolate icy wilderness.; High Elves reside on the magical island of Ulthuan (analogous to Atlantis).; Wood Elves live in the forests of Athel Loren in the Old World.; The sundering of the Elves was caused by a bitter civil war many thousands of years ago.; The Warhammer elves were inspired by Poul Anderson's works including Three Hearts and Three Lions and The Broken Sword. Excerpt: Warhammer Fantasy (later renamed Warhammer: The Old World ) is a fictional fantasy universe created by Games Workshop and used in many of its games, including the table top wargame Warhammer (originally Warhammer Fantasy Battle), the Warhammer Fantasy Roleplay (WFRP) pen-and-paper role-playing game , and a number of video games: the MMORPG Warhammer Online: Age of Reckoning , the strategy games Total War: Warhammer , Total War: Warhammer II , Total War: Warhammer III , and the two first-perso... | S2: The Dark Elves, also known as the Druchii or Naggarothi, are one of the three major Elven civilizations in the Warhammer universe.; They are ruled by the Witch King Malekith and reside on the continent of Naggaroth.; The Druchii are described as raiders, slavers, and heartless reavers who seek to despoil and conquer other races.; Their goal is to claim the High Elf realms of Ulthuan, which they consider their rightful inheritance.; The Dark Elves believe that the world loathes their existence and view all others as subjects to be enslaved or destroyed.; They are portrayed as sadistic, with a culture built on misery and pain.; The history of the Druchii includes the collapse of the Old Ones' star gate, which allowed Chaos into the world, leading to conflict and decline among the Elves.; The Dark Elves of the Warhammer universe faced an invasion by Chaos Daemons, which led to a significant conflict known as the Age of Endless Glory.; Aenarion the Defender is described as the greatest Elf hero who awakened the warlike nature of the Elves and became known as the 'Phoenix King' after surviving a ritual sacrifice in the sacred fire of Asuryan.; Aenarion's survival and transformation into the Phoenix King granted him immense power, inspiring courage among the Elves and causing Daemons to cower.; Caledor, the Dragontamer, joined Aenarion's cause with his Dragon riders and contributed significantly to the Elves' war effort against the Daemons.; Caledor devised a plan to create a magical vortex to siphon away Daemon power back into the Realm of Chaos. Excerpt: \" There are not enough words in your simple tongue to express our hatred for them, Human . Killers, despoilers, slavers and thieves we name them, but not one of these oft-earned titles begins to describe the depths of their depravity. They have neither mercy nor honour. They roam and kill in darkness called up by their foul sorceries. They are so base as to specifically target children for their depredations. The capricious folk of Ulthuan claim that they are their despised kin, exiled long a... | S3: The Dark Elves (Druchii) are a race from the Total War: Warhammer II game.; They have six playable factions led by different Legendary Lords.; Dark Elves dwell in Naggaroth after being exiled from Ulthuan.; Their military consists of elite troops, hydras, and other beasts.; They sail using Black Arks to take slaves for economic gain or sacrifice to their gods.; In gameplay, Dark Elves focus on elite infantry, cavalry, spellcasters, and hydras.; Dark Elf armies gain bonuses after inflicting damage in battle.; Slaves are a resource that boosts the economy but reduces public order.; Black Arks function as powerful naval units for recruiting at sea.; Rites allow bonuses when slaves are sacrificed.; Dark Elf lords can acquire Names of Power with varying effects.; Lords have loyalty stats, which may cause rebellion and offer items to high loyalty lords. Excerpt: The Dark Elves are a race introduced in Total War: Warhammer II . They have six playable factions, each led by a different Legendary Lord .\nThe Dark Elves are a sadistic, cruel race who dwell in the cold, bleak land of Naggaroth after long ago being exiled from Ulthuan . The Dark Elf military consists of small numbers of highly-disciplined elite troops which march to war alongside hydras and other beasts. The Dark Elves sail the seas in huge Black Arks , taking slaves to boost their economy,...\nSuggested correction or removal: Remove this claim if it cannot be corrected using the existing evidence.\n\nCorrect or remove every unsupported or contradicted claim. Remove a claim when the existing evidence cannot support it. Do not rewrite already verified sections.",
+      "sections": [
+        "key-figures"
+      ]
+    }
+  ],
+  "approval_information": {
+    "status": "Rejected",
+    "updated_at": "2026-12-20T10:18:11+00:00"
+  }
+}

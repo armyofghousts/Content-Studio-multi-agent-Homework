@@ -1,0 +1,33 @@
+{
+  "article_id": "f1716ea70dfc4acf93213d2208e2dfde",
+  "topic": "dark elves from warhammer universe",
+  "title": "Dark Elves of Warhammer: History, Culture, and Notable Figures",
+  "language": "en",
+  "writing_style": "informative",
+  "target_audience": "general",
+  "target_word_count": 1000,
+  "actual_word_count": 934,
+  "creation_date": "2026-12-19T17:44:53+00:00",
+  "approval_status": "Rejected",
+  "seo": {
+    "seo_title": "Dark Elves Warhammer: History, Culture & Notable Figures",
+    "meta_description": "Explore Dark Elves (Druchii) history in Warhammer Fantasy: Sundering, culture of sadism, raiding, key figures like Malekith and Aenarion.",
+    "slug": "dark-elves-warhammer-history-culture-notable-filters",
+    "keywords": [
+      "dark elves warhammer",
+      "druchii history",
+      "warhammer fantasy dark elves",
+      "sundering of elves",
+      "malekith dark elf"
+    ],
+    "tags": [
+      "warhammer fantasy",
+      "dark elves",
+      "druchii culture",
+      "sundering event"
+    ]
+  },
+  "langsmith_trace_id": "01a28f5c-b81b-714d-a604-7284a6a0d2ec",
+  "langsmith_trace_url": "https://aws.smith.langchain.com/o/b65757dc-afd6-4fce-82c4-7c8777c6f356/projects/p/5eec8fc9-cdd4-4878-8a49-c37b35875e9e/trace/01a28f5c-b81b-714d-a604-7284a6a0d2ec/run/01a28f5c-b81b-714d-a604-7284a6a0d2ec?start_time=2026-12-19T17%3A32%3A28.059893%2B00%3A00",
+  "verified": true
+}

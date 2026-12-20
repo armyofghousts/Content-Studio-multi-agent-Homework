@@ -1,0 +1,32 @@
+{
+  "article_id": "ce9f17f266b84379bdfe82b4dca4f7e9",
+  "topic": "How volcanoes work",
+  "title": "How Volcanoes Work: A Beginner's Guide",
+  "language": "en",
+  "writing_style": "informative",
+  "target_audience": "beginners",
+  "target_word_count": 500,
+  "actual_word_count": 484,
+  "creation_date": "2026-12-19T17:31:00+00:00",
+  "approval_status": "Published",
+  "seo": {
+    "seo_title": "How Volcanoes Work: Beginner's Guide to Earth's Fire",
+    "meta_description": "Learn how volcanoes work with this beginner-friendly guide covering magma formation, eruption types, and tectonic settings for understanding volcanic activity.",
+    "slug": "how-volcanoes-work-beginners-guide",
+    "keywords": [
+      "volcano basics",
+      "magma formation",
+      "explosive eruptions",
+      "effusive eruptions",
+      "tectonic plates"
+    ],
+    "tags": [
+      "geology",
+      "earth science",
+      "beginner volcanoes"
+    ]
+  },
+  "langsmith_trace_id": "01a28f53-d171-777e-99d1-6e680876d804",
+  "langsmith_trace_url": "https://aws.smith.langchain.com/o/b65757dc-afd6-4fce-82c4-7c8777c6f356/projects/p/5eec8fc9-cdd4-4878-8a49-c37b35875e9e/trace/01a28f53-d171-777e-99d1-6e680876d804/run/01a28f53-d171-777e-99d1-6e680876d804?start_time=2026-12-19T17%3A22%3A44.722026%2B00%3A00",
+  "verified": true
+}

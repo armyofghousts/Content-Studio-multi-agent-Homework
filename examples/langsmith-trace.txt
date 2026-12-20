@@ -1,0 +1,15 @@
+Successful generation traces
+
+Topic: How volcanoes work
+Generation ID: bd00ceafd7304c89bc58837135c103a6
+Article ID: ce9f17f266b84379bdfe82b4dca4f7e9
+Trace ID: 01a28f53-d171-777e-99d1-6e680876d804
+Trace URL: https://aws.smith.langchain.com/o/b65757dc-afd6-4fce-82c4-7c8777c6f356/projects/p/5eec8fc9-cdd4-4878-8a49-c37b35875e9e/trace/01a28f53-d171-777e-99d1-6e680876d804/run/01a28f53-d171-777e-99d1-6e680876d804?start_time=2026-12-19T17%3A22%3A44.722026%2B00%3A00
+
+Topic: dark elves from warhammer universe
+Generation ID: ad81a3683a91480f9fe241288b0fecc0
+Article ID: f1716ea70dfc4acf93213d2208e2dfde
+Trace ID: 01a28f5c-b81b-714d-a604-7284a6a0d2ec
+Trace URL: https://aws.smith.langchain.com/o/b65757dc-afd6-4fce-82c4-7c8777c6f356/projects/p/5eec8fc9-cdd4-4878-8a49-c37b35875e9e/trace/01a28f5c-b81b-714d-a604-7284a6a0d2ec/run/01a28f5c-b81b-714d-a604-7284a6a0d2ec?start_time=2026-12-19T17%3A32%3A28.059893%2B00%3A00
+
+These URLs were returned by LangSmith during the successful local generations. They were not fabricated.

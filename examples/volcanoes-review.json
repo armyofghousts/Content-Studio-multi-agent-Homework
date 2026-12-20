@@ -1,0 +1,656 @@
+{
+  "fact_check_results": {
+    "passed": true,
+    "claims": [
+      {
+        "claim": "A volcano is an opening or vent where molten rock, volcanic ash, and gases escape from Earth's interior",
+        "section": "What is a volcano?",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S2",
+          "S4"
+        ],
+        "explanation": "This definition matches the description in S2: 'A volcano is a vent or fissure allowing hot lava, volcanic ash, and gases to escape from a magma chamber.' It also aligns with S4's explanation that volcanoes are openings where lava, tephra (volcanic ash), and steam erupt.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "These openings allow material from deep within our planet to reach the surface",
+        "section": "What is a volcano?",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S2"
+        ],
+        "explanation": "This statement aligns with S2's description that volcanoes are vents allowing material from below Earth’s crust (magma chamber) to escape.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Volcanoes are often formed at places where tectonic plates meet or pull apart",
+        "section": "What is a volcano?",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S2"
+        ],
+        "explanation": "This matches S2's finding that 'volcanoes are most often found where tectonic plates are diverging or converging.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Magma, the molten rock beneath volcanoes, originates from the Earth's mantle through a process of melting.",
+        "section": "How Magma Forms: The Journey to the Surface",
+        "section_id": "magma-formation",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "S1 supports this claim by stating that magma forms where the mantle melts.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "This crucial step primarily occurs at specific geological locations: subduction zones, rifts, and hotspots [S1].",
+        "section": "How Magma Forms: The Journey to the Surface",
+        "section_id": "magma-formation",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "S1 supports this claim by stating that magma forms mainly at subduction zones, rifts, and hotspots.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "At subduction zones, one tectonic plate slides under another, introducing water into the mantle which lowers its melting point.",
+        "section": "How Magma Forms: The Journey to the Surface",
+        "section_id": "magma-formation",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "S1 supports this claim by stating that flux melting at subduction zones introduces water and lowers the melting point of the mantle.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Rifting areas experience stretching and thinning of the crust, reducing pressure and triggering melting.",
+        "section": "How Magma Forms: The Journey to the Surface",
+        "section_id": "magma-formation",
+        "status": "supported",
+        "source_ids": [
+          "S2"
+        ],
+        "explanation": "S2 supports this claim by stating that volcanoes can form where there is stretching and thinning of the crust's plates.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Hotspots involve upwelling plumes of hot material from deep within the Earth’s core-mantle boundary [S2].",
+        "section": "How Magma Forms: The Journey to the Surface",
+        "section_id": "magma-formation",
+        "status": "supported",
+        "source_ids": [
+          "S2"
+        ],
+        "explanation": "S2 supports this claim by stating that volcanism away from plate boundaries arises from upwelling diapirs called mantle plumes, 3,000 kilometers deep within Earth.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Only a small portion of rock melts during these events, resulting in magma with varying chemical compositions [S1].",
+        "section": "How Magma Forms: The Journey to the Surface",
+        "section_id": "magma-formation",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "S1 supports this claim by stating that only a small fraction of hot rock melts during each process, resulting in magma with different chemistry than its source.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Volcanic eruptions can broadly be categorized as either explosive or effusive",
+        "section": "Types of Volcanic Eruptions: Explosive vs. Effusive",
+        "section_id": "eruption-types",
+        "status": "supported",
+        "source_ids": [
+          "S3",
+          "S6"
+        ],
+        "explanation": "Both S3 and S6 confirm that volcanic eruptions are classified into explosive and effusive types.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Explosive events are driven by a combination of gas pressure and the viscosity (stickiness) of magma",
+        "section": "Types of Volcanic Eruptions: Explosive vs. Effusive",
+        "section_id": "eruption-types",
+        "status": "supported",
+        "source_ids": [
+          "S6"
+        ],
+        "explanation": "S6 explains that gas pressure from dissolved volatiles in magma, combined with magma viscosity, drives explosive eruptions.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "As magma rises towards the surface, dissolved gases expand rapidly, creating intense bursts of material propelled into the atmosphere",
+        "section": "Types of Volcanic Eruptions: Explosive vs. Effusive",
+        "section_id": "eruption-types",
+        "status": "supported",
+        "source_ids": [
+          "S6"
+        ],
+        "explanation": "S6 describes how gas bubbles form and expand as magma rises due to pressure drop.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "In contrast, effusive eruptions involve lava flows that emerge relatively calmly without significant explosions",
+        "section": "Types of Volcanic Eruptions: Explosive vs. Effusive",
+        "section_id": "eruption-types",
+        "status": "supported",
+        "source_ids": [
+          "S3",
+          "S6"
+        ],
+        "explanation": "S3 and S6 both describe effusive eruptions as non-explosive, involving lava flows.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "These are typically associated with less viscous magmas where gas can escape more easily",
+        "section": "Types of Volcanic Eruptions: Explosive vs. Effusive",
+        "section_id": "eruption-types",
+        "status": "supported",
+        "source_ids": [
+          "S6"
+        ],
+        "explanation": "S6 explains that effusive eruptions occur when magma is less viscous, allowing gases to escape.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The type of eruption significantly impacts its potential danger to surrounding areas",
+        "section": "Types of Volcanic Eruptions: Explosive vs. Effusive",
+        "section_id": "eruption-types",
+        "status": "supported",
+        "source_ids": [
+          "S3",
+          "S6"
+        ],
+        "explanation": "Both S3 and S6 imply that the nature of an eruption (explosive or effusive) affects its impact on human populations.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Cinder cones are small volcanoes primarily composed of volcanic ash and cinders, often forming around a single vent.",
+        "section": "Understanding Volcano Types: From Cinder Cones to Stratovolcanoes",
+        "section_id": "volcano-types",
+        "status": "supported",
+        "source_ids": [
+          "S5"
+        ],
+        "explanation": "S5 explicitly states that 'Cinder cones are small volcanoes made of volcanic ash, cinders, and other tephra that have piled up around a vent.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "These distinctive features typically reach heights less than 330 meters (1,000 feet).",
+        "section": "Understanding Volcano Types: From Cinder Cones to Stratovolcanoes",
+        "section_id": "volcano-types",
+        "status": "supported",
+        "source_ids": [
+          "S5"
+        ],
+        "explanation": "S5 confirms that 'Cinder cones are usually less than 1,000 feet (330 meters) tall.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The formation process usually involves a short eruptive period lasting only months.",
+        "section": "Understanding Volcano Types: From Cinder Cones to Stratovolcanoes",
+        "section_id": "volcano-types",
+        "status": "supported",
+        "source_ids": [
+          "S5"
+        ],
+        "explanation": "S5 states that 'Cinder cones typically form in a single eruptive period lasting a few months.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "While the term 'cinder' refers to small pieces of cooled lava, cinder cones themselves represent larger accumulations of this material alongside other tephra.",
+        "section": "Understanding Volcano Types: From Cinder Cones to Stratovolcanoes",
+        "section_id": "volcano-types",
+        "status": "supported",
+        "source_ids": [
+          "S5"
+        ],
+        "explanation": "S5 defines 'cinder' as 'small to large pieces of highly vesicular lava that cooled in air during flight after eruption from a vent,' and describes cinder cones as made up of volcanic ash, cinders, and other tephra.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Fluid lava flows may also emerge from vents at their base",
+        "section": "Understanding Volcano Types: From Cinder Cones to Stratovolcanoes",
+        "section_id": "volcano-types",
+        "status": "supported",
+        "source_ids": [
+          "S5"
+        ],
+        "explanation": "S5 notes that 'Cinder cones typically form in a single eruptive period lasting a few months and may include fluid lava flows from base vents.'",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Volcanoes are most commonly found where tectonic plates interact, either moving apart or colliding.",
+        "section": "Where Do Volcanoes Occur? Tectonic Settings Explained",
+        "section_id": "volcano-locations",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this claim by stating that volcanoes are most often found where tectonic plates are diverging or converging.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Divergent boundaries, like mid-ocean ridges and rifts, typically produce volcanoes characterized by nonexplosive lava flows.",
+        "section": "Where Do Volcanoes Occur? Tectonic Settings Explained",
+        "section_id": "volcano-locations",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this claim by stating that divergent tectonic activity usually results in nonexplosive volcanoes.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "In contrast, subduction zones—where one plate slides beneath another—often generate more explosive stratovolcanoes due to the buildup of pressure from gases trapped in viscous magma.",
+        "section": "Where Do Volcanoes Occur? Tectonic Settings Explained",
+        "section_id": "volcano-locations",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this claim by stating that convergent tectonic activity causes violent eruptions.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The majority of Earth's volcanic activity occurs underwater because most tectonic boundaries are located within our oceans.",
+        "section": "Where Do Volcanoes Occur? Tectonic Settings Explained",
+        "section_id": "volcano-locations",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "S2 supports this claim by stating that most volcanoes are found underwater because most plate boundaries are underwater.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Understanding volcanoes is crucial, as they are openings where lava, tephra (small rocks), and steam erupt onto Earth's surface",
+        "section": "Why Understanding Volcanoes Matters for Beginners",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [
+          "S4"
+        ],
+        "explanation": "This claim is supported by S4, which states that volcanoes are openings or vents where lava, tephra, and steam erupt.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Learning about these geological features helps beginners understand how magma rises due to buoyancy and pressure",
+        "section": "Why Understanding Volcanoes Matters for Beginners",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [
+          "S4"
+        ],
+        "explanation": "This claim is supported by S4, which explains that magma rises due to buoyancy and pressure.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Volcanoes often form at places where tectonic plates meet or pull apart",
+        "section": "Why Understanding Volcanoes Matters for Beginners",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [
+          "S2"
+        ],
+        "explanation": "This claim is supported by S2, which states that volcanoes are most often found where tectonic plates are diverging or converging.",
+        "suggested_correction": ""
+      }
+    ],
+    "issues": [],
+    "missing_citations": [],
+    "invalid_source_ids": [],
+    "revision_feedback": "",
+    "revision_items": [],
+    "sections_to_revise": [],
+    "verification_stats": {
+      "supported_claims": 27,
+      "unsupported_claims": 0,
+      "contradicted_claims": 0,
+      "modified_sections": 1,
+      "reused_results": 5,
+      "verification_duration_seconds": 16.75
+    }
+  },
+  "final_verification_result": {
+    "passed": true,
+    "claims": [
+      {
+        "claim": "A volcano is an opening or vent in Earth’s surface through which molten rock, volcanic ash, and gases escape from the planet's interior",
+        "section": "What is a volcano?",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S2",
+          "S4"
+        ],
+        "explanation": "This definition matches descriptions of volcanoes found in both S2 and S4.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "These openings allow material originating deep within our planet to reach the surface",
+        "section": "What is a volcano?",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S2",
+          "S4"
+        ],
+        "explanation": "This statement aligns with descriptions in S2 and S4 that describe magma rising from below Earth's crust through vents.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Volcanoes frequently form where tectonic plates converge or diverge",
+        "section": "What is a volcano?",
+        "section_id": "intro",
+        "status": "supported",
+        "source_ids": [
+          "S2",
+          "S4"
+        ],
+        "explanation": "This statement is supported by S2 and S4, which both describe volcanoes forming at convergent and divergent plate boundaries.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Magma, the molten rock beneath volcanoes, forms through a melting process in Earth’s mantle.",
+        "section": "How Magma Forms: The Journey to the Surface",
+        "section_id": "magma-formation",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "S1 supports this claim by stating that magma forms where the mantle melts.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "This crucial step primarily occurs at specific geological locations: subduction zones, rifts, and hotspots [S1].",
+        "section": "How Magma Forms: The Journey to the Surface",
+        "section_id": "magma-formation",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "S1 confirms that magma forms mainly at subduction zones, rifts, and hotspots.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "At subduction zones, one tectonic plate slides under another, introducing water into the mantle which lowers its melting point.",
+        "section": "How Magma Forms: The Journey to the Surface",
+        "section_id": "magma-formation",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "S1 supports this by explaining that flux melting at subduction zones involves water lowering the melting point of rock.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Rifting areas experience stretching and thinning of the crust, reducing pressure and triggering melting.",
+        "section": "How Magma Forms: The Journey to the Surface",
+        "section_id": "magma-formation",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "This is supported by S1's mention of magma forming via decompression melting at rifts.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Hotspots involve upwelling plumes of hot material from deep within Earth’s core-mantle boundary [S2].",
+        "section": "How Magma Forms: The Journey to the Surface",
+        "section_id": "magma-formation",
+        "status": "supported",
+        "source_ids": [
+          "S2"
+        ],
+        "explanation": "This is supported by S2, which describes mantle plumes as upwelling diapirs from the core–mantle boundary.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Only a small portion of rock melts during these events, resulting in magma with varying chemical compositions [S1].",
+        "section": "How Magma Forms: The Journey to the Surface",
+        "section_id": "magma-formation",
+        "status": "supported",
+        "source_ids": [
+          "S1"
+        ],
+        "explanation": "This is supported by S1's statement that only a small fraction of hot rock melts during each process.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Volcanic eruptions can be broadly categorized as either explosive or effusive",
+        "section": "Types of Volcanic Eruptions: Explosive vs. Effusive",
+        "section_id": "eruption-types",
+        "status": "supported",
+        "source_ids": [
+          "S3",
+          "S6"
+        ],
+        "explanation": "Both S3 and S6 mention that volcanic eruptions are classified into explosive and effusive types.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Explosive events are driven by a combination of gas pressure and magma viscosity (stickiness)",
+        "section": "Types of Volcanic Eruptions: Explosive vs. Effusive",
+        "section_id": "eruption-types",
+        "status": "supported",
+        "source_ids": [
+          "S6"
+        ],
+        "explanation": "S6 explains that the explosiveness is influenced by gas pressure and magma viscosity.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "As magma rises toward the surface, dissolved gases expand rapidly, creating intense bursts of material propelled into the atmosphere",
+        "section": "Types of Volcanic Eruptions: Explosive vs. Effusive",
+        "section_id": "eruption-types",
+        "status": "supported",
+        "source_ids": [
+          "S6"
+        ],
+        "explanation": "S6 describes how gas bubbles form and expand as magma rises due to pressure drop.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "In contrast, effusive eruptions involve lava flows that emerge relatively calmly without significant explosions",
+        "section": "Types of Volcanic Eruptions: Explosive vs. Effusive",
+        "section_id": "eruption-types",
+        "status": "supported",
+        "source_ids": [
+          "S3",
+          "S6"
+        ],
+        "explanation": "S3 and S6 both describe effusive eruptions as non-explosive, involving lava flows.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "These typically occur with less viscous magmas where gases can escape more easily",
+        "section": "Types of Volcanic Eruptions: Explosive vs. Effusive",
+        "section_id": "eruption-types",
+        "status": "supported",
+        "source_ids": [
+          "S6"
+        ],
+        "explanation": "S6 explains that effusive eruptions are associated with low-viscosity magma, allowing gas to escape.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The type of eruption significantly impacts its potential danger to surrounding areas",
+        "section": "Types of Volcanic Eruptions: Explosive vs. Effusive",
+        "section_id": "eruption-types",
+        "status": "supported",
+        "source_ids": [
+          "S3",
+          "S6"
+        ],
+        "explanation": "Both S3 and S6 imply that the nature of an eruption (explosive or effusive) affects its impact on human populations.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "A cinder cone is a small volcano primarily composed of volcanic ash and cinders, often forming around a single vent.",
+        "section": "Understanding Volcano Types: From Cinder Cones to Stratovolcanoes",
+        "section_id": "volcano-types",
+        "status": "supported",
+        "source_ids": [
+          "S5"
+        ],
+        "explanation": "S5 confirms that cinder cones are small volcanoes made of volcanic ash, cinders, and other tephra around a vent.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "These distinctive features typically reach heights less than 330 meters (1,000 feet).",
+        "section": "Understanding Volcano Types: From Cinder Cones to Stratovolcanoes",
+        "section_id": "volcano-types",
+        "status": "supported",
+        "source_ids": [
+          "S5"
+        ],
+        "explanation": "S5 states that cinder cones are usually less than 1,000 feet (330 meters) tall.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The formation process usually involves a short eruptive period lasting only months.",
+        "section": "Understanding Volcano Types: From Cinder Cones to Stratovolcanoes",
+        "section_id": "volcano-types",
+        "status": "supported",
+        "source_ids": [
+          "S5"
+        ],
+        "explanation": "S5 confirms that cinder cones typically form in a single eruptive period lasting a few months.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "While the term 'cinder' refers to small pieces of cooled lava, cinder cones represent larger accumulations of this material alongside other tephra.",
+        "section": "Understanding Volcano Types: From Cinder Cones to Stratovolcanoes",
+        "section_id": "volcano-types",
+        "status": "supported",
+        "source_ids": [
+          "S5"
+        ],
+        "explanation": "S5 defines 'cinder' as small to large pieces of highly vesicular lava that cooled in air during flight, and cinder cones are made up of such material alongside other tephra.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Fluid lava flows may also emerge from vents at their base",
+        "section": "Understanding Volcano Types: From Cinder Cones to Stratovolcanoes",
+        "section_id": "volcano-types",
+        "status": "supported",
+        "source_ids": [
+          "S5"
+        ],
+        "explanation": "S5 mentions that cinder cones may include fluid lava flows from base vents.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Volcanoes are most commonly found where tectonic plates interact, either moving apart or colliding.",
+        "section": "Where Do Volcanoes Occur? Tectonic Settings Explained",
+        "section_id": "volcano-locations",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "The source S2 supports this claim by stating that volcanoes are most often found where tectonic plates are diverging or converging.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Divergent boundaries, such as mid-ocean ridges and rifts, typically produce volcanoes characterized by nonexplosive lava flows.",
+        "section": "Where Do Volcanoes Occur? Tectonic Settings Explained",
+        "section_id": "volcano-locations",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "The source S2 supports this claim by stating that volcanoes resulting from divergent tectonic activity are usually nonexplosive.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "In contrast, subduction zones—where one plate slides beneath another—often generate more explosive stratovolcanoes due to pressure buildup from gases trapped in viscous magma.",
+        "section": "Where Do Volcanoes Occur? Tectonic Settings Explained",
+        "section_id": "volcano-locations",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "The source S2 supports this claim by stating that volcanoes resulting from convergent tectonic activity cause violent eruptions.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "The majority of Earth’s volcanic activity occurs underwater because most tectonic boundaries are located within our oceans.",
+        "section": "Where Do Volcanoes Occur? Tectonic Settings Explained",
+        "section_id": "volcano-locations",
+        "status": "supported",
+        "source_ids": [],
+        "explanation": "The source S2 supports this claim by stating that most volcanoes are found underwater because most plate boundaries are underwater.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Understanding volcanoes is crucial, as they represent openings where lava, tephra (small rocks), and steam erupt onto the Earth's surface",
+        "section": "Why Understanding Volcanoes Matters for Beginners",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [
+          "S4"
+        ],
+        "explanation": "This claim is supported by S4, which states that volcanoes are openings or vents where lava, tephra (small rocks), and steam erupt onto the Earth's surface.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "Learning about these geological features helps beginners understand how magma rises due to buoyancy and pressure",
+        "section": "Why Understanding Volcanoes Matters for Beginners",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [
+          "S4"
+        ],
+        "explanation": "This claim is supported by S4, which explains that magma is molten rock, crystals, and dissolved gas that rises due to buoyancy and pressure from within it.",
+        "suggested_correction": ""
+      },
+      {
+        "claim": "They often form at places where tectonic plates meet or pull apart",
+        "section": "Why Understanding Volcanoes Matters for Beginners",
+        "section_id": "conclusion",
+        "status": "supported",
+        "source_ids": [
+          "S2"
+        ],
+        "explanation": "This claim is supported by S2, which states that volcanoes are most often found where tectonic plates are diverging or converging.",
+        "suggested_correction": ""
+      }
+    ],
+    "issues": [],
+    "missing_citations": [],
+    "invalid_source_ids": [],
+    "revision_feedback": "",
+    "revision_items": [],
+    "sections_to_revise": [],
+    "verification_stats": {
+      "supported_claims": 27,
+      "unsupported_claims": 0,
+      "contradicted_claims": 0,
+      "modified_sections": 6,
+      "reused_results": 0,
+      "verification_duration_seconds": 72.83
+    }
+  },
+  "revision_count": 3,
+  "revision_history": [
+    {
+      "revision": 1,
+      "feedback": "Section ID: conclusion\nOriginal claim: Understanding volcanoes is crucial, especially as many areas worldwide face volcanic hazards.\nVerification status: unsupported\nReason: The claim about the importance of understanding volcanoes due to global volcanic hazards is not directly supported by any specific evidence in S4 or other sources provided.\nRelevant source evidence: S1: Volcanoes work because melted rock (magma) is lighter than solid rock and full of dissolved gas.; Magma forms where the mantle melts, mainly at subduction zones, rifts, and hotspots.; Magma rises into storage zones in the crust and erupts when gas pressure breaks through to the surface.; Runny, low-silica magma usually flows out as lava, while sticky, silica-rich magma tends to explode.; Most eruptions are the last step in a long journey that starts tens of kilometers down with partial melting of hot rock.; Magma can form via decompression melting at divergent boundaries and hotspots, flux melting at subduction zones, or heat transfer melting in the crust.; Only a small fraction of the rock melts during each process, resulting in magma with different chemistry than its source.; Subduction zones build long chains of steep stratovolcanoes, 564 of them in our count, because flux melting yields wet, sticky magma.; Rift zones host a mix of fissures, shields and cones fed by runny basalt.; Intraplate volcanoes are most often volcanic fields of many small vents, plus giant hotspot shields such as Mauna Loa.; Only 2.8 percent of rated intraplate eruptions reached VEI 4 or more, compared with 10.1 percent at subduction zones.; Two forces drive magma upward: buoyancy and gas. Excerpt: At a Glance\nVolcanoes work because melted rock is lighter than solid rock and full of dissolved gas. Magma forms where the mantle melts, mainly at subduction zones, rifts and hotspots, rises into storage zones in the crust, and erupts when gas pressure breaks through to the surface. Runny, low-silica magma usually flows out as lava, while sticky, silica-rich magma tends to explode.\nWhat Happens Inside a Volcano?\nWhere Does Magma Come From?\nWhy Do Most Volcanoes Form at Plate Boundaries?\nWhat... | S2: A volcano is a vent or fissure allowing hot lava, volcanic ash, and gases to escape from a magma chamber.; Volcanoes are most often found where tectonic plates are diverging or converging.; Most volcanoes are underwater because most plate boundaries are underwater.; Mid-ocean ridges have volcanoes caused by divergent tectonic plates.; The Pacific Ring of Fire has volcanoes caused by convergent tectonic plates.; Volcanoes from divergent activity are usually nonexplosive, while those from convergent activity cause violent eruptions.; Volcanoes can form where there is stretching and thinning of the crust's plates, such as in the East African Rift.; Volcanism away from plate boundaries arises from upwelling diapirs called mantle plumes.; This results in hotspot volcanism or intraplate volcanism, with examples like the Hawaiian hotspot.; Volcanoes are usually not created at transform tectonic boundaries where plates slide past each other.; Volcanoes are classified as active, dormant, or extinct based on their eruption frequency.; Active volcanoes have a history of eruptions and may erupt again. Excerpt: A volcano is a vent or fissure in the crust of a planetary-mass object that allows hot lava , volcanic ash , and gases to escape from a magma chamber below the surface. On Earth, volcanoes are most often found where tectonic plates are diverging or converging , and because most of Earth's plate boundaries are underwater, most volcanoes are found underwater. For example, a mid-ocean ridge , such as the Mid-Atlantic Ridge , has volcanoes caused by divergent tectonic plates whereas the Pacific R... | S3: A volcanic eruption occurs when material is expelled from a volcanic vent or fissure.; Volcanic eruptions are classified into three main types: magmatic, phreatic, and phreatomagmatic.; Magmatic eruptions involve the decompression of gas within magma that propels it forward.; Phreatic eruptions are driven by the superheating of steam due to close proximity of magma and exhibit no magmatic release.; Phreatomagmatic eruptions result from direct interaction between magma and water, unlike phreatic eruptions where no fresh magma reaches the surface.; Subtypes include Hawaiian, Strombolian, Vulcanian, Surtseyan, Pelean, Plin, ultra-Plinian, subglacial, and phreatic eruptions.; The Volcanic Explosivity Index (VEI) is an order-of-magnitude scale from 0 to 8 that correlates with eruptive types and measures eruption strength.; Volcanic eruptions can be explosive or effusive, with explosive ones characterized by gas-driven explosions propelling magma and tephra, while effusive eruptions involve lava flows without significant explosion.; Hawaiian eruptions are typically not very dangerous due to fluid lava fountains and flows.; Plinian eruptions are large, violent, and highly dangerous explosive events.; Volcanoes can display multiple eruptive styles within a single cycle and may exhibit lateral or fissure eruptions.; Some Hawaiian eruptions originate from rift zones. Excerpt: A volcanic eruption occurs when material is expelled from a volcanic vent or fissure . Several types of volcanic eruptions have been distinguished by volcanologists . These are often named after famous volcanoes where that type of behavior has been observed. Some volcanoes may exhibit only one characteristic type of eruption during a period of activity, while others may display an entire sequence of types all in one eruptive series.\nThere are three main types of volcanic eruptions. Magmatic e...\nSuggested correction or removal: Remove this claim if it cannot be corrected using the existing evidence.\n\nSection ID: conclusion\nOriginal claim: Learning about these powerful geological features allows us to better grasp Earth's dynamic processes and the potential risks associated with eruptions.\nVerification status: unsupported\nReason: This statement is a general assertion not directly supported by any specific evidence in S4 or other sources provided.\nRelevant source evidence: S1: Volcanoes work because melted rock (magma) is lighter than solid rock and full of dissolved gas.; Magma forms where the mantle melts, mainly at subduction zones, rifts, and hotspots.; Magma rises into storage zones in the crust and erupts when gas pressure breaks through to the surface.; Runny, low-silica magma usually flows out as lava, while sticky, silica-rich magma tends to explode.; Most eruptions are the last step in a long journey that starts tens of kilometers down with partial melting of hot rock.; Magma can form via decompression melting at divergent boundaries and hotspots, flux melting at subduction zones, or heat transfer melting in the crust.; Only a small fraction of the rock melts during each process, resulting in magma with different chemistry than its source.; Subduction zones build long chains of steep stratovolcanoes, 564 of them in our count, because flux melting yields wet, sticky magma.; Rift zones host a mix of fissures, shields and cones fed by runny basalt.; Intraplate volcanoes are most often volcanic fields of many small vents, plus giant hotspot shields such as Mauna Loa.; Only 2.8 percent of rated intraplate eruptions reached VEI 4 or more, compared with 10.1 percent at subduction zones.; Two forces drive magma upward: buoyancy and gas. Excerpt: At a Glance\nVolcanoes work because melted rock is lighter than solid rock and full of dissolved gas. Magma forms where the mantle melts, mainly at subduction zones, rifts and hotspots, rises into storage zones in the crust, and erupts when gas pressure breaks through to the surface. Runny, low-silica magma usually flows out as lava, while sticky, silica-rich magma tends to explode.\nWhat Happens Inside a Volcano?\nWhere Does Magma Come From?\nWhy Do Most Volcanoes Form at Plate Boundaries?\nWhat... | S2: A volcano is a vent or fissure allowing hot lava, volcanic ash, and gases to escape from a magma chamber.; Volcanoes are most often found where tectonic plates are diverging or converging.; Most volcanoes are underwater because most plate boundaries are underwater.; Mid-ocean ridges have volcanoes caused by divergent tectonic plates.; The Pacific Ring of Fire has volcanoes caused by convergent tectonic plates.; Volcanoes from divergent activity are usually nonexplosive, while those from convergent activity cause violent eruptions.; Volcanoes can form where there is stretching and thinning of the crust's plates, such as in the East African Rift.; Volcanism away from plate boundaries arises from upwelling diapirs called mantle plumes.; This results in hotspot volcanism or intraplate volcanism, with examples like the Hawaiian hotspot.; Volcanoes are usually not created at transform tectonic boundaries where plates slide past each other.; Volcanoes are classified as active, dormant, or extinct based on their eruption frequency.; Active volcanoes have a history of eruptions and may erupt again. Excerpt: A volcano is a vent or fissure in the crust of a planetary-mass object that allows hot lava , volcanic ash , and gases to escape from a magma chamber below the surface. On Earth, volcanoes are most often found where tectonic plates are diverging or converging , and because most of Earth's plate boundaries are underwater, most volcanoes are found underwater. For example, a mid-ocean ridge , such as the Mid-Atlantic Ridge , has volcanoes caused by divergent tectonic plates whereas the Pacific R... | S3: A volcanic eruption occurs when material is expelled from a volcanic vent or fissure.; Volcanic eruptions are classified into three main types: magmatic, phreatic, and phreatomagmatic.; Magmatic eruptions involve the decompression of gas within magma that propels it forward.; Phreatic eruptions are driven by the superheating of steam due to close proximity of magma and exhibit no magmatic release.; Phreatomagmatic eruptions result from direct interaction between magma and water, unlike phreatic eruptions where no fresh magma reaches the surface.; Subtypes include Hawaiian, Strombolian, Vulcanian, Surtseyan, Pelean, Plin, ultra-Plinian, subglacial, and phreatic eruptions.; The Volcanic Explosivity Index (VEI) is an order-of-magnitude scale from 0 to 8 that correlates with eruptive types and measures eruption strength.; Volcanic eruptions can be explosive or effusive, with explosive ones characterized by gas-driven explosions propelling magma and tephra, while effusive eruptions involve lava flows without significant explosion.; Hawaiian eruptions are typically not very dangerous due to fluid lava fountains and flows.; Plinian eruptions are large, violent, and highly dangerous explosive events.; Volcanoes can display multiple eruptive styles within a single cycle and may exhibit lateral or fissure eruptions.; Some Hawaiian eruptions originate from rift zones. Excerpt: A volcanic eruption occurs when material is expelled from a volcanic vent or fissure . Several types of volcanic eruptions have been distinguished by volcanologists . These are often named after famous volcanoes where that type of behavior has been observed. Some volcanoes may exhibit only one characteristic type of eruption during a period of activity, while others may display an entire sequence of types all in one eruptive series.\nThere are three main types of volcanic eruptions. Magmatic e...\nSuggested correction or removal: Remove this claim if it cannot be corrected using the existing evidence.\n\nSection ID: conclusion\nOriginal claim: This knowledge empowers communities and scientists alike to prepare for and mitigate the impacts of future volcanic activity [S4].\nVerification status: unsupported\nReason: While S4 provides information about volcanoes, it does not explicitly state that knowledge empowers communities or scientists to prepare and mitigate the impacts of future volcanic activity.\nRelevant source evidence: S1: Volcanoes work because melted rock (magma) is lighter than solid rock and full of dissolved gas.; Magma forms where the mantle melts, mainly at subduction zones, rifts, and hotspots.; Magma rises into storage zones in the crust and erupts when gas pressure breaks through to the surface.; Runny, low-silica magma usually flows out as lava, while sticky, silica-rich magma tends to explode.; Most eruptions are the last step in a long journey that starts tens of kilometers down with partial melting of hot rock.; Magma can form via decompression melting at divergent boundaries and hotspots, flux melting at subduction zones, or heat transfer melting in the crust.; Only a small fraction of the rock melts during each process, resulting in magma with different chemistry than its source.; Subduction zones build long chains of steep stratovolcanoes, 564 of them in our count, because flux melting yields wet, sticky magma.; Rift zones host a mix of fissures, shields and cones fed by runny basalt.; Intraplate volcanoes are most often volcanic fields of many small vents, plus giant hotspot shields such as Mauna Loa.; Only 2.8 percent of rated intraplate eruptions reached VEI 4 or more, compared with 10.1 percent at subduction zones.; Two forces drive magma upward: buoyancy and gas. Excerpt: At a Glance\nVolcanoes work because melted rock is lighter than solid rock and full of dissolved gas. Magma forms where the mantle melts, mainly at subduction zones, rifts and hotspots, rises into storage zones in the crust, and erupts when gas pressure breaks through to the surface. Runny, low-silica magma usually flows out as lava, while sticky, silica-rich magma tends to explode.\nWhat Happens Inside a Volcano?\nWhere Does Magma Come From?\nWhy Do Most Volcanoes Form at Plate Boundaries?\nWhat... | S2: A volcano is a vent or fissure allowing hot lava, volcanic ash, and gases to escape from a magma chamber.; Volcanoes are most often found where tectonic plates are diverging or converging.; Most volcanoes are underwater because most plate boundaries are underwater.; Mid-ocean ridges have volcanoes caused by divergent tectonic plates.; The Pacific Ring of Fire has volcanoes caused by convergent tectonic plates.; Volcanoes from divergent activity are usually nonexplosive, while those from convergent activity cause violent eruptions.; Volcanoes can form where there is stretching and thinning of the crust's plates, such as in the East African Rift.; Volcanism away from plate boundaries arises from upwelling diapirs called mantle plumes.; This results in hotspot volcanism or intraplate volcanism, with examples like the Hawaiian hotspot.; Volcanoes are usually not created at transform tectonic boundaries where plates slide past each other.; Volcanoes are classified as active, dormant, or extinct based on their eruption frequency.; Active volcanoes have a history of eruptions and may erupt again. Excerpt: A volcano is a vent or fissure in the crust of a planetary-mass object that allows hot lava , volcanic ash , and gases to escape from a magma chamber below the surface. On Earth, volcanoes are most often found where tectonic plates are diverging or converging , and because most of Earth's plate boundaries are underwater, most volcanoes are found underwater. For example, a mid-ocean ridge , such as the Mid-Atlantic Ridge , has volcanoes caused by divergent tectonic plates whereas the Pacific R... | S3: A volcanic eruption occurs when material is expelled from a volcanic vent or fissure.; Volcanic eruptions are classified into three main types: magmatic, phreatic, and phreatomagmatic.; Magmatic eruptions involve the decompression of gas within magma that propels it forward.; Phreatic eruptions are driven by the superheating of steam due to close proximity of magma and exhibit no magmatic release.; Phreatomagmatic eruptions result from direct interaction between magma and water, unlike phreatic eruptions where no fresh magma reaches the surface.; Subtypes include Hawaiian, Strombolian, Vulcanian, Surtseyan, Pelean, Plin, ultra-Plinian, subglacial, and phreatic eruptions.; The Volcanic Explosivity Index (VEI) is an order-of-magnitude scale from 0 to 8 that correlates with eruptive types and measures eruption strength.; Volcanic eruptions can be explosive or effusive, with explosive ones characterized by gas-driven explosions propelling magma and tephra, while effusive eruptions involve lava flows without significant explosion.; Hawaiian eruptions are typically not very dangerous due to fluid lava fountains and flows.; Plinian eruptions are large, violent, and highly dangerous explosive events.; Volcanoes can display multiple eruptive styles within a single cycle and may exhibit lateral or fissure eruptions.; Some Hawaiian eruptions originate from rift zones. Excerpt: A volcanic eruption occurs when material is expelled from a volcanic vent or fissure . Several types of volcanic eruptions have been distinguished by volcanologists . These are often named after famous volcanoes where that type of behavior has been observed. Some volcanoes may exhibit only one characteristic type of eruption during a period of activity, while others may display an entire sequence of types all in one eruptive series.\nThere are three main types of volcanic eruptions. Magmatic e...\nSuggested correction or removal: Remove this claim if it cannot be corrected using the existing evidence.\n\nCorrect or remove every unsupported or contradicted claim. Remove a claim when the existing evidence cannot support it. Do not rewrite already verified sections.",
+      "sections": [
+        "conclusion"
+      ]
+    },
+    {
+      "revision": 2,
+      "feedback": "Section ID: conclusion\nOriginal claim: This knowledge allows for a better understanding of Earth’s dynamic processes and the potential risks associated with volcanic eruptions\nVerification status: unsupported\nReason: No source directly supports this specific claim about 'potential risks' or 'dynamic processes.'\nRelevant source evidence: S1: Volcanoes work because melted rock (magma) is lighter than solid rock and full of dissolved gas.; Magma forms where the mantle melts, mainly at subduction zones, rifts, and hotspots.; Magma rises into storage zones in the crust and erupts when gas pressure breaks through to the surface.; Runny, low-silica magma usually flows out as lava, while sticky, silica-rich magma tends to explode.; Most eruptions are the last step in a long journey that starts tens of kilometers down with partial melting of hot rock.; Magma can form via decompression melting at divergent boundaries and hotspots, flux melting at subduction zones, or heat transfer melting in the crust.; Only a small fraction of the rock melts during each process, resulting in magma with different chemistry than its source.; Subduction zones build long chains of steep stratovolcanoes, 564 of them in our count, because flux melting yields wet, sticky magma.; Rift zones host a mix of fissures, shields and cones fed by runny basalt.; Intraplate volcanoes are most often volcanic fields of many small vents, plus giant hotspot shields such as Mauna Loa.; Only 2.8 percent of rated intraplate eruptions reached VEI 4 or more, compared with 10.1 percent at subduction zones.; Two forces drive magma upward: buoyancy and gas. Excerpt: At a Glance\nVolcanoes work because melted rock is lighter than solid rock and full of dissolved gas. Magma forms where the mantle melts, mainly at subduction zones, rifts and hotspots, rises into storage zones in the crust, and erupts when gas pressure breaks through to the surface. Runny, low-silica magma usually flows out as lava, while sticky, silica-rich magma tends to explode.\nWhat Happens Inside a Volcano?\nWhere Does Magma Come From?\nWhy Do Most Volcanoes Form at Plate Boundaries?\nWhat... | S2: A volcano is a vent or fissure allowing hot lava, volcanic ash, and gases to escape from a magma chamber.; Volcanoes are most often found where tectonic plates are diverging or converging.; Most volcanoes are underwater because most plate boundaries are underwater.; Mid-ocean ridges have volcanoes caused by divergent tectonic plates.; The Pacific Ring of Fire has volcanoes caused by convergent tectonic plates.; Volcanoes from divergent activity are usually nonexplosive, while those from convergent activity cause violent eruptions.; Volcanoes can form where there is stretching and thinning of the crust's plates, such as in the East African Rift.; Volcanism away from plate boundaries arises from upwelling diapirs called mantle plumes.; This results in hotspot volcanism or intraplate volcanism, with examples like the Hawaiian hotspot.; Volcanoes are usually not created at transform tectonic boundaries where plates slide past each other.; Volcanoes are classified as active, dormant, or extinct based on their eruption frequency.; Active volcanoes have a history of eruptions and may erupt again. Excerpt: A volcano is a vent or fissure in the crust of a planetary-mass object that allows hot lava , volcanic ash , and gases to escape from a magma chamber below the surface. On Earth, volcanoes are most often found where tectonic plates are diverging or converging , and because most of Earth's plate boundaries are underwater, most volcanoes are found underwater. For example, a mid-ocean ridge , such as the Mid-Atlantic Ridge , has volcanoes caused by divergent tectonic plates whereas the Pacific R... | S3: A volcanic eruption occurs when material is expelled from a volcanic vent or fissure.; Volcanic eruptions are classified into three main types: magmatic, phreatic, and phreatomagmatic.; Magmatic eruptions involve the decompression of gas within magma that propels it forward.; Phreatic eruptions are driven by the superheating of steam due to close proximity of magma and exhibit no magmatic release.; Phreatomagmatic eruptions result from direct interaction between magma and water, unlike phreatic eruptions where no fresh magma reaches the surface.; Subtypes include Hawaiian, Strombolian, Vulcanian, Surtseyan, Pelean, Plin, ultra-Plinian, subglacial, and phreatic eruptions.; The Volcanic Explosivity Index (VEI) is an order-of-magnitude scale from 0 to 8 that correlates with eruptive types and measures eruption strength.; Volcanic eruptions can be explosive or effusive, with explosive ones characterized by gas-driven explosions propelling magma and tephra, while effusive eruptions involve lava flows without significant explosion.; Hawaiian eruptions are typically not very dangerous due to fluid lava fountains and flows.; Plinian eruptions are large, violent, and highly dangerous explosive events.; Volcanoes can display multiple eruptive styles within a single cycle and may exhibit lateral or fissure eruptions.; Some Hawaiian eruptions originate from rift zones. Excerpt: A volcanic eruption occurs when material is expelled from a volcanic vent or fissure . Several types of volcanic eruptions have been distinguished by volcanologists . These are often named after famous volcanoes where that type of behavior has been observed. Some volcanoes may exhibit only one characteristic type of eruption during a period of activity, while others may display an entire sequence of types all in one eruptive series.\nThere are three main types of volcanic eruptions. Magmatic e...\nSuggested correction or removal: Remove this claim if it cannot be corrected using the existing evidence.\n\nCorrect or remove every unsupported or contradicted claim. Remove a claim when the existing evidence cannot support it. Do not rewrite already verified sections.",
+      "sections": [
+        "conclusion"
+      ]
+    },
+    {
+      "revision": 3,
+      "feedback": "Section ID: conclusion\nOriginal claim: Studying them also highlights potential hazards associated with volcanic activity\nVerification status: unsupported\nReason: This claim is not directly supported by any cited source in the research evidence.\nRelevant source evidence: S1: Volcanoes work because melted rock (magma) is lighter than solid rock and full of dissolved gas.; Magma forms where the mantle melts, mainly at subduction zones, rifts, and hotspots.; Magma rises into storage zones in the crust and erupts when gas pressure breaks through to the surface.; Runny, low-silica magma usually flows out as lava, while sticky, silica-rich magma tends to explode.; Most eruptions are the last step in a long journey that starts tens of kilometers down with partial melting of hot rock.; Magma can form via decompression melting at divergent boundaries and hotspots, flux melting at subduction zones, or heat transfer melting in the crust.; Only a small fraction of the rock melts during each process, resulting in magma with different chemistry than its source.; Subduction zones build long chains of steep stratovolcanoes, 564 of them in our count, because flux melting yields wet, sticky magma.; Rift zones host a mix of fissures, shields and cones fed by runny basalt.; Intraplate volcanoes are most often volcanic fields of many small vents, plus giant hotspot shields such as Mauna Loa.; Only 2.8 percent of rated intraplate eruptions reached VEI 4 or more, compared with 10.1 percent at subduction zones.; Two forces drive magma upward: buoyancy and gas. Excerpt: At a Glance\nVolcanoes work because melted rock is lighter than solid rock and full of dissolved gas. Magma forms where the mantle melts, mainly at subduction zones, rifts and hotspots, rises into storage zones in the crust, and erupts when gas pressure breaks through to the surface. Runny, low-silica magma usually flows out as lava, while sticky, silica-rich magma tends to explode.\nWhat Happens Inside a Volcano?\nWhere Does Magma Come From?\nWhy Do Most Volcanoes Form at Plate Boundaries?\nWhat... | S2: A volcano is a vent or fissure allowing hot lava, volcanic ash, and gases to escape from a magma chamber.; Volcanoes are most often found where tectonic plates are diverging or converging.; Most volcanoes are underwater because most plate boundaries are underwater.; Mid-ocean ridges have volcanoes caused by divergent tectonic plates.; The Pacific Ring of Fire has volcanoes caused by convergent tectonic plates.; Volcanoes from divergent activity are usually nonexplosive, while those from convergent activity cause violent eruptions.; Volcanoes can form where there is stretching and thinning of the crust's plates, such as in the East African Rift.; Volcanism away from plate boundaries arises from upwelling diapirs called mantle plumes.; This results in hotspot volcanism or intraplate volcanism, with examples like the Hawaiian hotspot.; Volcanoes are usually not created at transform tectonic boundaries where plates slide past each other.; Volcanoes are classified as active, dormant, or extinct based on their eruption frequency.; Active volcanoes have a history of eruptions and may erupt again. Excerpt: A volcano is a vent or fissure in the crust of a planetary-mass object that allows hot lava , volcanic ash , and gases to escape from a magma chamber below the surface. On Earth, volcanoes are most often found where tectonic plates are diverging or converging , and because most of Earth's plate boundaries are underwater, most volcanoes are found underwater. For example, a mid-ocean ridge , such as the Mid-Atlantic Ridge , has volcanoes caused by divergent tectonic plates whereas the Pacific R... | S3: A volcanic eruption occurs when material is expelled from a volcanic vent or fissure.; Volcanic eruptions are classified into three main types: magmatic, phreatic, and phreatomagmatic.; Magmatic eruptions involve the decompression of gas within magma that propels it forward.; Phreatic eruptions are driven by the superheating of steam due to close proximity of magma and exhibit no magmatic release.; Phreatomagmatic eruptions result from direct interaction between magma and water, unlike phreatic eruptions where no fresh magma reaches the surface.; Subtypes include Hawaiian, Strombolian, Vulcanian, Surtseyan, Pelean, Plin, ultra-Plinian, subglacial, and phreatic eruptions.; The Volcanic Explosivity Index (VEI) is an order-of-magnitude scale from 0 to 8 that correlates with eruptive types and measures eruption strength.; Volcanic eruptions can be explosive or effusive, with explosive ones characterized by gas-driven explosions propelling magma and tephra, while effusive eruptions involve lava flows without significant explosion.; Hawaiian eruptions are typically not very dangerous due to fluid lava fountains and flows.; Plinian eruptions are large, violent, and highly dangerous explosive events.; Volcanoes can display multiple eruptive styles within a single cycle and may exhibit lateral or fissure eruptions.; Some Hawaiian eruptions originate from rift zones. Excerpt: A volcanic eruption occurs when material is expelled from a volcanic vent or fissure . Several types of volcanic eruptions have been distinguished by volcanologists . These are often named after famous volcanoes where that type of behavior has been observed. Some volcanoes may exhibit only one characteristic type of eruption during a period of activity, while others may display an entire sequence of types all in one eruptive series.\nThere are three main types of volcanic eruptions. Magmatic e...\nSuggested correction or removal: Remove this claim if it cannot be corrected using the existing evidence.\n\nCorrect or remove every unsupported or contradicted claim. Remove a claim when the existing evidence cannot support it. Do not rewrite already verified sections.",
+      "sections": [
+        "conclusion"
+      ]
+    }
+  ],
+  "approval_information": {
+    "status": "Published",
+    "updated_at": "2026-12-20T10:22:01+00:00"
+  }
+}

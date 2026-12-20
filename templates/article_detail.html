@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}Article Detail · AI Blog Generator{% endblock %}
+{% block nav_articles %}active{% endblock %}
+{% block content %}
+<section class="hero">
+    <p><a href="/articles">Back to Library</a></p>
+    <h1 id="article-title">Loading article…</h1>
+    <p id="article-meta" class="muted"></p>
+</section>
+<section class="card">
+    <div id="detail-message" class="notice" hidden></div>
+    <div class="detail-actions" id="detail-actions" hidden>
+        <button id="approve-btn" class="btn btn-primary" type="button">Approve and Publish</button>
+        <button id="reject-btn" class="btn btn-ghost" type="button">Reject Article</button>
+        <a id="download-btn" class="btn btn-ghost" href="#">Download Markdown</a>
+        <button id="delete-btn" class="btn btn-danger" type="button">Delete Article</button>
+        <a class="btn btn-ghost" href="/articles">Back to Library</a>
+    </div>
+    <div class="detail-tabs" id="detail-tabs" hidden>
+        <button class="detail-tab active" type="button" data-tab="article" id="tab-article">Article</button>
+        <button class="detail-tab" type="button" data-tab="technical" id="tab-technical">Technical details</button>
+    </div>
+    <div id="article-tab" class="tab-panel">
+        <article id="article-body" class="article-body"></article>
+    </div>
+    <div id="technical-tab" class="tab-panel" hidden>
+        <section class="meta-grid" id="seo-panel">
+            <h2>SEO metadata</h2>
+            <p><strong>SEO title:</strong> <span id="seo-title"></span></p>
+            <p><strong>Meta description:</strong> <span id="seo-description"></span></p>
+            <p><strong>Slug:</strong> <span id="seo-slug"></span></p>
+            <p><strong>Keywords:</strong> <span id="seo-keywords"></span></p>
+            <p><strong>Tags:</strong> <span id="seo-tags"></span></p>
+            <p><strong>Body word count:</strong> <span id="word-count"></span></p>
+            <p><strong>Creation date:</strong> <span id="creation-date"></span></p>
+            <p><strong>Approval status:</strong> <span id="approval-status"></span></p>
+            <p id="trace-row" hidden>
+                <strong>LangSmith trace:</strong>
+                <a id="trace-btn" href="#" target="_blank" rel="noopener noreferrer">View LangSmith Trace</a>
+            </p>
+        </section>
+        <section id="factcheck-panel">
+            <h2>Fact-check summary</h2>
+            <ul id="factcheck-summary" class="summary-list"></ul>
+            <details class="factcheck-details">
+                <summary>Detailed fact-check results</summary>
+                <pre id="factcheck-details" class="code-block"></pre>
+            </details>
+        </section>
+    </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>
+    window.ARTICLE_ID = {{ article_id|tojson }};
+</script>
+<script src="{{ url_for('static', filename='js/articles.js') }}"></script>
+{% endblock %}

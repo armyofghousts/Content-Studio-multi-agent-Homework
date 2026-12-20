@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Articles Library · AI Blog Generator{% endblock %}
+{% block nav_articles %}active{% endblock %}
+{% block content %}
+<section class="hero">
+    <h1>Articles Library</h1>
+    <p>Only successfully generated and verified articles appear here. Approval status is stored locally.</p>
+</section>
+<section class="card">
+    <div id="library-message" class="notice" hidden></div>
+    <div id="article-list" class="article-list">
+        <p class="muted">Loading articles…</p>
+    </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/articles.js') }}"></script>
+{% endblock %}
